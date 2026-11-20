@@ -1,7 +1,25 @@
 AI%20infrastructure%20venue%3AMLSys%3A: []
 AI%20infrastructure%20venue%3ANeurIPS%3A: []
 AI%20infrastructure%20venue%3AICML%3A: []
-AI%20infrastructure%20venue%3AICLR%3A: []
+AI%20infrastructure%20venue%3AICLR%3A:
+- author: Sayash Kapoor, Benedikt Stroebl, Peter Kirgis, Nitya Nadgir, Zachary S.
+    Siegel, Boyi Wei, Tianci Xue, Ziru Chen, Felix Chen, Saiteja Utpala, Franck Ndzomga,
+    Dheeraj Oruganty, Sophie Luskin, Kangheng Liu, Botao Yu, Amit Arora, Dongyoon
+    Hahm, Harsh Trivedi, Huan Sun 0001, Juyong Lee, Tengjun Jin, Yifan Mai 0001, Yifei
+    Zhou, Yuxuan Zhu 0003, Rishi Bommasani, Daniel Kang 0001, Dawn Song, Peter Henderson
+    0002, Yu Su 0001, Percy Liang, Arvind Narayanan
+  title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KapoorSKNSWXCCU26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0928f924a344aaebbb7f6cd8d56e34c-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KapoorSKNSWXCCU26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 AI%20infrastructure%20venue%3AAAAI%3A: []
 AI%20infrastructure%20venue%3AIJCAI%3A: []
 AI%20infrastructure%20venue%3AACL%3A: []
@@ -214,7 +232,24 @@ AI%20schedul%20venue%3AWWW%3A: []
 AI%20schedul%20venue%3ACVPR%3A: []
 AI%20schedul%20venue%3AICCV%3A: []
 AI%20schedul%20venue%3AECCV%3A: []
-AI%20schedul%20venue%3AOSDI%3A: []
+AI%20schedul%20venue%3AOSDI%3A:
+- author: Suyi Li 0002, Lingyun Yang, Haoxuan Yu, Sheng Yao 0006, Tianyuan Wu, Xiaoxiao
+    Jiang, Hanfeng Lu, Kangjin Wang, Chenhao Wang, Shenglin Xu, Lun Wang, Qingyang
+    Duan, Shenghao Liang, Xiu Lin, Meng Zhang, Wenchao Wu, Yinghao Yu, Guodong Yang,
+    Liping Zhang 0013, Wei Wang 0030
+  title: 'Heterogeneity at Hyperscale: Characterization and Scheduling of Large Production
+    AI Clusters at Alibaba (Operational Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/LiYYYWJLWWXWDLL26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/li-suyi
+  url: https://dblp.org/rec/conf/osdi/LiYYYWJLWWXWDLL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 AI%20schedul%20venue%3ASOSP%3A: []
 AI%20schedul%20streamid%3Aconf%2Feurosys%3A:
 - author: Yilei Lu 0002, Dongbiao He, Teng Ma 0006, Zhe Liu, Letian Ruan, Jinlei Jiang,
@@ -5191,6 +5226,40 @@ distributed%20training%20streamid%3Ajournals%2Ftkde%3A:
     GNN training methods.
   abstract_cn: ''
   related_code: ''
+- author: Hongzheng Li, Siyu Lou, Yingxia Shao, Ya-Wen Li 0001, Lixing Zhang, Hongbo
+    Yin, Wentao Zhang 0001
+  title: Efficient Distributed Mini-Batch GNN Training With Decentralized Batch Processing.
+  venue: IEEE Trans. Knowl. Data Eng.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/tkde/LiLSLZYZ26
+  doi: 10.1109/TKDE.2026.3721629
+  ee: https://doi.org/10.1109/TKDE.2026.3721629
+  url: https://dblp.org/rec/journals/tkde/LiLSLZYZ26
+  abstract: Distributed mini-batch Graph Neural Network (GNN) training is a crucial
+    technique for learning large-scale graphs. Existing training methods typically
+    rely on a centralized batch processing pipeline, where a single worker manages
+    the entire lifespan of a batch. Consequently, the communication volume is linearly
+    proportional to the computation graph size, which grows exponentially with the
+    number of GNN layers, leading to prohibitive communication costs. In this paper,
+    we propose DEGNN, an efficient distributed GNN training framework that adopts
+    a push computation to data strategy. By distributing the neighbor preparation
+    workload to workers where the graph data resides, we design a decentralized batch
+    processing pipeline in DEGNN that decouples the communication volume from the
+    computation graph size. To realize this pipeline effectively, we propose LAMP,
+    a Locality-Aware Multi-layer neighbor Preparation strategy. Specifically, LAMP
+    constructs the aggregation skeleton via a locality-aware Computation Graph (CG)
+    generation strategy. It then performs multi-layer aggregation to capture multi-hop
+    neighborhood information without cross-worker communication, leveraging quantized
+    historical embeddings to satisfy the recursive dependency of GNN layers. To further
+    enhance end-to-end efficiency, we introduce a two-level computation graph fusion
+    mechanism and an asynchronous pipeline to minimize computation overhead and hide
+    communication latency. Empirical results demonstrate that DEGNN outperforms state-of-the-art
+    distributed training systems, achieving up to 6.05× speedup while maintaining
+    model accuracy.
+  abstract_cn: ''
+  related_code: ''
 parallel%20training%20venue%3AMLSys%3A:
 - author: Anxhelo Xhebraj, Sean Lee, Hanfeng Chen, Vinod Grover
   title: Scaling Deep Learning Training with MPMD Pipeline Parallelism.
@@ -5695,6 +5764,50 @@ parallel%20training%20venue%3AICLR%3A:
     on both math reasoning and execution-based code generation benchmarks.
   abstract_cn: ''
   related_code: ''
+- author: Xiaojing Qi, Lun Du, Xinyuan Zhang, Lanning Wei, Tao Jin, Da Zheng 0004
+  title: 'Hierarchy Decoding: A Training-free Parallel Decoding Strategy for Diffusion
+    Large Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/QiDZWJZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a5186fc46f727e9d1f442cbc5ffb3fc5-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/QiDZWJZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Ahan Gupta, Zhihao Wang, Neel Dani, Masahiro Tanaka, Olatunji Ruwase, Minjia
+    Zhang
+  title: 'AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence
+    Parallelism.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GuptaWDTRZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/992ac52bd51cb3db6a64e35da8b3ce19-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GuptaWDTRZ26
+  abstract: 'Large-language-models (LLMs) demonstrate enormous utility in long-context
+    tasks which require processing prompts that consist of tens to hundreds of thousands
+    of tokens. However, existing LLM training libraries do not provide easy to use
+    abstractions to optimize for long-context training, instead focusing on optimizations
+    for models with large parameter counts through ZeRO-3/FSDP, Tensor and Pipeline
+    parallelism. This forces users to rewrite LLM training libraries to incorporate
+    compositions of various complex long-context optimizations, such as sequence-parallelism,
+    to training pipelines; a process that requires in-depth expertise, reducing developer
+    productivity. To tackle these challenges, we introduce AutoSP: the first automated
+    solution to automatically optimize LLM training for longer-contexts. AutoSP compiles
+    models and applies a targeted set of optimizations: automated sequence parallelism,
+    and long-context aware activation-checkpointing, to drastically enhance LLM trainability
+    at negligible cost to throughput. Our evaluation demonstrates AutoSP''s capability
+    on both NVIDIA and AMD hardware, increasing training contexts by upto 2.7$\times$
+    and 2.5$\times$ respectively over competitive hand-written baseline at negligible
+    cost to runtime performance.'
+  abstract_cn: ''
+  related_code: ''
 parallel%20training%20venue%3AAAAI%3A:
 - author: Xiaozhe Ren, Qiong Luo 0001
   title: 'BitDP: Ultra-low-bit Communication for Data Parallelism in LLM Training.'
@@ -6145,6 +6258,21 @@ parallel%20training%20venue%3AOSDI%3A:
     mitigates the workload imbalance during 4D parallelism LLM training and achieves
     an average speedup of 1.23x when applying WLB-LLM in our internal LLM training
     framework.
+  abstract_cn: ''
+  related_code: ''
+- author: Weifang Hu, Langshi Chen, Man Yuan, Youyang Yao, Xiulong Yuan, Li Tian,
+    Yong Li 0045, Wei Lin 0016, Xuanhua Shi, Zhengping Qian, Jingren Zhou 0001
+  title: 'Tessera: A Holistic Pipeline Parallelism Framework for Trillion-Parameter
+    Heterogeneous MoE Training (Operational Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/HuCYYYTLLSQZ26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/hu-weifang
+  url: https://dblp.org/rec/conf/osdi/HuCYYYTLLSQZ26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 parallel%20training%20venue%3ASOSP%3A:
@@ -9865,6 +9993,323 @@ LLM%20inference%20venue%3AICLR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Guangyuan Ma, Yongliang Ma, Xuanrui Gou, Zhenpeng Su, Ming Zhou 0001, Songlin
+    Hu 0001
+  title: 'LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster
+    Query Inference.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/MaMGSZH26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bcd11db0b26d8fc2266b91d3ff982ed1-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/MaMGSZH26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Kangjun Noh, Seongchan Lee, Ilmun Kim, Kyungwoo Song
+  title: Multi-LLM Adaptive Conformal Inference for Reliable LLM Response.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/NohLKS26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/NohLKS26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Qianyue Hao, Sibo Li 0001, Jian Yuan, Yong Li 0008
+  title: 'RL of Thoughts: Navigating LLM Reasoning with Inference-time Reinforcement
+    Learning.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HaoLYL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c09916f6f0c428a97a09a53648e5002e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HaoLYL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Song Bian 0002, Tao Yu, Shivaram Venkataraman, Youngsuk Park
+  title: 'Scaling Laws Meet Model Architecture: Toward Inference-Efficient LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/BianYVP26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd2eb5250696753ea37141bbd89bb569-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/BianYVP26
+  abstract: Scaling the number of parameters and the size of training data has proven
+    to be an effective strategy for improving large language model (LLM) performance.
+    Yet, as these models grow increasingly powerful and widely deployed, the cost
+    of inference has become a pressing concern. Despite its importance, the trade-off
+    between model accuracy and inference efficiency remains underexplored. In this
+    work, we examine how key architectural factors, hidden size, the allocation of
+    parameters between MLP and attention (mlp-to-attention ratio), and grouped-query
+    attention (GQA), influence both inference cost and accuracy. We introduce a conditional
+    scaling law that augments the Chinchilla framework with architectural information,
+    along with a search framework for identifying architectures that are simultaneously
+    inference-efficient and accurate. To validate our approach, we train more than
+    200 models spanning 80M to 3B parameters and 8B to 100B training tokens, and fit
+    the proposed conditional scaling law. Our results show that the conditional scaling
+    law reliably predicts optimal architectural choices and that the resulting models
+    outperform existing open-source baselines. Under the same training budget, optimized
+    architectures achieve up to 2.1% higher accuracy and 42% greater inference throughput
+    compared to LLaMA-3.2.
+  abstract_cn: ''
+  related_code: ''
+- author: Eyal German, Sagiv Antebi, Daniel Samira, Asaf Shabtai, Yuval Elovici
+  title: 'Tab-MIA: A Benchmark Dataset for Membership Inference Attacks on Tabular
+    Data in LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GermanASSE26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c260440b937496ab0bf093cb184986ff-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GermanASSE26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Divij Handa, Mihir Parmar, Aswin RRV, Md Nayem Uddin, Hamid Palangi, Chitta
+    Baral
+  title: 'GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HandaPRUPB26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea9cfce070cebac95fec35f35b298e30-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HandaPRUPB26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Zihao An, Huajun Bai, Ziqiong Liu, Dong Li 0025, Emad Barsoum
+  title: 'PARD: Accelerating LLM Inference with Low‑Cost PARallel Draft Model Adaptation.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/AnBLLB26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea17f1a1685d65e66af19da44471b9ae-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/AnBLLB26
+  abstract: The autoregressive nature of large language models (LLMs) fundamentally
+    limits inference speed, as each forward pass generates only a single token and
+    is often bottlenecked by memory bandwidth. Speculative decoding has emerged as
+    a promising solution, adopting a draft-then-verify strategy to accelerate token
+    generation. While the EAGLE series achieves strong acceleration, its requirement
+    of training a separate draft head for each target model introduces substantial
+    adaptation costs. In this work, we propose \textbf{PARD (PARallel Draft)}, a novel
+    speculative decoding method featuring \textit{target-independence} and \textit{parallel
+    token prediction}. Specifically, PARD enables a single draft model to be applied
+    across an entire family of target models without requiring separate training for
+    each variant, thereby minimizing adaptation costs. Meanwhile, PARD substantially
+    accelerates inference by predicting multiple future tokens within a single forward
+    pass of the draft phase. To further reduce the training adaptation cost of PARD,
+    we propose a COnditional Drop-token (COD) mechanism based on the integrity of
+    prefix key-value states, enabling autoregressive draft models to be adapted into
+    parallel draft models at low-cost. Our experiments show that the proposed COD
+    method improves draft model training efficiency by \textbf{3$\times$} compared
+    with traditional masked prediction training. On the \texttt{vLLM} inference framework,
+    PARD achieves up to \textbf{3.67$\times$} speedup on LLaMA3.1-8B, reaching \textbf{264.88}
+    tokens per second, which is \textbf{1.15$\times$} faster than EAGLE-3. Our code
+    is available at https://github.com/AMD-AIG-AIMA/PARD.
+  abstract_cn: ''
+  related_code: https://github.com/AMD-AIG-AIMA/PARD
+- author: Zonghang Li, Tao Li, Wenjiao Feng, Rongxing Xiao, Jianshu She, Hong Huang
+    0005, Mohsen Guizani, Hongfang Yu, Qirong Ho, Wei Xiang, Xue Liu 0001
+  title: 'Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home
+    Clusters.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiLFXSHGYHXL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e991e5587c1daa49bbf9a818b3f02f9a-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiLFXSHGYHXL26
+  abstract: On-device inference offers privacy, offline use, and instant response,
+    but consumer hardware restricts large language models (LLMs) to low throughput
+    and capability. To overcome this challenge, we present prima.cpp, a distributed
+    on-device inference system that runs 30-70B LLMs on consumer home clusters with
+    mixed CPUs/GPUs, insufficient RAM/VRAM, slow disks, Wi-Fi links, and heterogeneous
+    OSs. We introduce pipelined-ring parallelism (PRP) to overlap disk I/O with compute
+    and communication, and address the prefetch-release conflict in mmap-based offloading.
+    We further propose Halda, a heterogeneity-aware scheduler that co-optimizes per-device
+    CPU/GPU workloads and device selection under RAM/VRAM constraints. On four consumer
+    home devices, a 70B model reaches 674 ms/token TPOT with <6% memory pressure,
+    and a 32B model with speculative decoding achieves 26 tokens/s. Compared with
+    llama.cpp, exo, and dllama, our proposed prima.cpp achieves 5-17 times lower TPOT,
+    supports fine-grained model sizes from 8B to 70B, ensures broader cross-OS and
+    quantization compatibility, and remains OOM-free, while also being Wi-Fi tolerant,
+    privacy-preserving, and hardware-independent. The code is available at https://github.com/OpenCPIL/prima.cpp.
+  abstract_cn: ''
+  related_code: https://github.com/OpenCPIL/prima.cpp
+- author: Kaiyan Zhang, Kai Tian 0002, Runze Liu 0002, Sihang Zeng, Xuekai Zhu, Guoli
+    Jia, Yuchen Fan 0001, Xingtai Lv, Yuxin Zuo, Che Jiang, Yuru Wang, Jianyu Wang
+    0012, Ermo Hua, Xinwei Long, Junqi Gao, Youbang Sun, Zhiyuan Ma 0005, Ganqu Cui,
+    Ning Ding 0002, Biqing Qi, Bowen Zhou 0002
+  title: 'MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhangTLZZJFLZJW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e045c55a71fb4fc04d9a20579415247d-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhangTLZZJFLZJW26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Gang Lin, Dongfang Li 0002, Zhuoen Chen, Yukun Shi, Xuhui Chen, Baotian
+    Hu, Min Zhang 0005
+  title: 'LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse
+    Decoding.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LinLCSCHZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c480a3cb6e3dad26db9bd384016f3d70-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LinLCSCHZ26
+  abstract: 'The proliferation of long-context large language models (LLMs) exposes
+    a key bottleneck: the rapidly expanding key-value cache during decoding, which
+    imposes heavy memory and latency costs. While recent approaches attempt to alleviate
+    this by sharing a single set of crucial tokens across layers, such coarse-grained
+    sharing undermines model performance by neglecting the functional diversity of
+    attention heads. To address this, we propose LycheeDecode, an efficient decoding
+    method centered on a fine-grained hybrid-head attention mechanism that employs
+    a hardware-efficient top-k selection strategy. Specifically, the novel HardKuma-based
+    mechanism partitions attention heads into a small subset of retrieval heads that
+    dynamically identify crucial tokens and a majority of sparse heads that reuse
+    them for efficient computation. Through extensive experiments on leading models
+    like Llama3 and Qwen3 across diverse benchmarks for long-context understanding
+    (e.g., LongBench, RULER) and complex reasoning (e.g., AIME24, OlympiadBench),
+    we demonstrate that LycheeDecode achieves generative quality comparable to, and
+    at times surpassing even the full-attention baseline. Crucially, this is accomplished
+    with up to a 2.7x speedup at a 128K context length. By preserving the functional
+    diversity of attention heads, our fine-grained strategy overcomes the performance
+    bottlenecks of existing methods, providing a powerful and validated pathway to
+    both efficient and high-quality long-context LLM inference.'
+  abstract_cn: ''
+  related_code: ''
+- author: Guanxi Lu, Hao Chen, Yuto Karashima, Zhican Wang, Daichi Fujiki, Hongxiang
+    Fan
+  title: 'AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block
+    Size.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LuCKWFF26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e2eeb89acc98e8e506d719e330cbc43a-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LuCKWFF26
+  abstract: 'Diffusion-based large language models (dLLMs) are gaining attention for
+    their inherent capacity for parallel decoding, offering a compelling alternative
+    to autoregressive LLMs. Among various decoding strategies, block-wise semi-autoregressive
+    (semi-AR) approaches are widely adopted due to their support for KV caching and
+    their favorable accuracy-speed trade-off. However, this paper identifies two fundamental
+    limitations in the conventional semi-AR decoding approach that applies a fixed
+    block size: i) late decoding overhead, where the unmasking of high-confidence
+    tokens outside the current block is unnecessarily delayed, and ii) premature decoding
+    error, where low-confidence tokens inside the current block are committed too
+    early, leading to incorrect tokens. This paper presents the first systematic investigation
+    challenging the fixed block size setting in semi-AR decoding. Through a statistical
+    analysis of confidence dynamics during the denoising process, we identify a volatility
+    band (VB) region during dLLM decoding, which encodes local semantic structure
+    and can be used to guide adaptive block sizing. Leveraging these insights, we
+    introduce AdaBlock-dLLM, a training-free, plug-and-play scheduler that adaptively
+    aligns block boundaries with semantic steps by adjusting block size during runtime.
+    Extensive experiments across diverse benchmarks show that AdaBlock-dLLM achieves
+    up to 5.3% accuracy improvement under the same throughput budget. Beyond inference-time
+    optimization, we hope our semantics-aware adaptive scheduling approach and confidence-based
+    analysis will inspire future training strategies for dLLMs. Our code is available
+    at https://github.com/lgxi24/AdaBlock-dLLM.'
+  abstract_cn: ''
+  related_code: https://github.com/lgxi24/AdaBlock-dLLM
+- author: Wei Huang 0039, Anda Cheng, Yinggui Wang
+  title: 'GradPruner: Gradient-guided Layer Pruning Enabling Efficient Fine-Tuning
+    and Inference for LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuangCW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d2a82382022ed312cf10025f47388235-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuangCW26
+  abstract: Fine-tuning Large Language Models (LLMs) with downstream data is often
+    considered time-consuming and expensive. Structured pruning methods are primarily
+    employed to improve the inference efficiency of pre-trained models. Meanwhile,
+    they often require additional time and memory for training, knowledge distillation,
+    structure search, and other strategies, making efficient model fine-tuning challenging
+    to achieve. To simultaneously enhance the training and inference efficiency of
+    downstream task fine-tuning, we introduce GradPruner, which can prune layers of
+    LLMs guided by gradients in the early stages of fine-tuning. GradPruner uses the
+    cumulative gradients of each parameter during the initial phase of fine-tuning
+    to compute the Initial Gradient Information Accumulation Matrix (IGIA-Matrix)
+    to assess the importance of layers and perform pruning. We sparsify the pruned
+    layers based on the IGIA-Matrix and merge them with the remaining layers. Only
+    elements with the same sign are merged to reduce interference from sign variations.
+    We conducted extensive experiments on two LLMs across eight downstream datasets.
+    Including medical, financial, and general benchmark tasks. The results demonstrate
+    that GradPruner has achieved a parameter reduction of 40% with only a 0.99% decrease
+    in accuracy. Our code is publicly available.
+  abstract_cn: ''
+  related_code: ''
+- author: Ben Finkelshtein, Silviu Cucerzan, Sujay Kumar Jauhar, Ryen White
+  title: 'Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph
+    Inference.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/FinkelshteinCJW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca3b1f24fc0238edf5ed1ad226b9d655-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/FinkelshteinCJW26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Dong Yan, Jian Liang 0001, Ran He 0001, Tieniu Tan
+  title: Stop Tracking Me! Proactive Defense Against Attribute Inference Attack in
+    LLMs.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/YanLHT26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f1c131d41c3d5119a8de329140b3384e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/YanLHT26
+  abstract: Recent studies have shown that large language models (LLMs) can infer
+    private user attributes (e.g., age, location, gender) from user-generated text
+    shared online, enabling rapid and large-scale privacy breaches. Existing anonymization-based
+    defenses are coarse-grained, lacking word-level precision in anonymizing privacy-leaking
+    elements. Moreover, they are inherently limited as altering user text to hide
+    sensitive cues still allows attribute inference to occur through models' reasoning
+    capabilities. To address these limitations, we propose a unified defense framework
+    that combines fine-grained anonymization (TRACE) with inference-preventing optimization
+    (RPS). TRACE leverages attention mechanisms and inference chain generation to
+    identify and anonymize privacy-leaking textual elements, while RPS employs a lightweight
+    two-stage optimization strategy to induce model rejection behaviors, thereby preventing
+    attribute inference. Evaluations across diverse LLMs show that TRACE-RPS reduces
+    attribute inference accuracy from around 50\% to below 5\% on open-source models.
+    In addition, our approach offers strong cross-model generalization, prompt-variation
+    robustness, and utility-privacy tradeoffs. Our code is available at https://github.com/Jasper-Yan/TRACE-RPS.
+  abstract_cn: ''
+  related_code: https://github.com/Jasper-Yan/TRACE-RPS
 LLM%20inference%20venue%3AAAAI%3A:
 - author: Zhuomin He, Yizhen Yao, Pengfei Zuo, Bin Gao, Qinya Li, Zhenzhe Zheng 0001,
     Fan Wu 0006
@@ -13645,6 +14090,39 @@ LLM%20inference%20venue%3ACVPR%3A:
     strategy, respectively.
   abstract_cn: ''
   related_code: ''
+- author: Junkun Jiang, Ho Yin Au, Jingyu Xiang, Jie Chen 0026
+  title: 'LaMoGen: Language to Motion Generation Through LLM-Guided Symbolic Inference.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/JiangAXC26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_LaMoGen_Language_to_Motion_Generation_Through_LLM-Guided_Symbolic_Inference_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/JiangAXC26
+  abstract: Human motion is highly expressive and naturally aligned with language,
+    yet prevailing methods relying heavily on joint text-motion embeddings struggle
+    to synthesize temporally accurate, detailed motions and often lack explainability.
+    To address these limitations, we introduce LabanLite, a motion representation
+    developed by adapting and extending the Labanotation system. Unlike black-box
+    text-motion embeddings, LabanLite encodes each atomic body-part action (e.g.,
+    a single left-foot step) as a discrete Laban symbol paired with a textual template.
+    This abstraction decomposes complex motions into interpretable symbol sequences
+    and body-part instructions, establishing a symbolic link between high-level language
+    and low-level motion trajectories. Building on LabanLite, we present LaMoGen,
+    a Text-to-LabanLite-to-Motion Generation framework that enables large language
+    models (LLMs) to compose motion sequences through symbolic reasoning. The LLM
+    interprets motion patterns, relates them to textual descriptions, and recombines
+    symbols into executable plans, producing motions that are both interpretable and
+    linguistically grounded. To support rigorous evaluation, we introduce a Labanotation-based
+    benchmark with structured description-motion pairs and three metrics that jointly
+    measure text-motion alignment across symbolic, temporal, and harmony dimensions.
+    Experiments demonstrate that LaMoGen establishes a new baseline for both interpretability
+    and controllability, outperforming prior methods on our benchmark and two public
+    datasets. These results highlight the advantages of symbolic reasoning and agent-based
+    design for language-driven motion synthesis.
+  abstract_cn: ''
+  related_code: ''
 LLM%20inference%20venue%3AICCV%3A:
 - author: Yiwu Zhong, Zhuoming Liu 0001, Yin Li 0003, Liwei Wang 0009
   title: 'AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning.'
@@ -13728,6 +14206,49 @@ LLM%20inference%20venue%3AOSDI%3A:
     is available at https://github.com/microsoft/sarathi-serve.
   abstract_cn: ''
   related_code: https://github.com/microsoft/sarathi-serve
+- author: Haonan Wu, Yanqing Chen, Kun Qian 0021, Xue Li 0024, Jingbo Xu 0001, Erci
+    Xu, Ennan Zhai 0001, Wenyuan Yu, Guangtao Xue, Jingren Zhou 0001
+  title: 'StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference (Operational
+    Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/WuCQLXXZYXZ26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/wu-haonan
+  url: https://dblp.org/rec/conf/osdi/WuCQLXXZYXZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Tong Xin 0005, Xinrui Shi, Mingkai Dong 0002, Zeyu Mi
+  title: 'Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM
+    Inference with Sereno.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/XinSDM26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/xin
+  url: https://dblp.org/rec/conf/osdi/XinSDM26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Yapeng Jiang, Minghao Gan, Zicong Hong, Wuhui Chen, Junyuan Liang, Yue Yu
+    0001, Meng Guo, Zibin Zheng
+  title: 'Kairox: Adaptive GPU-CPU Hybrid LLM Inference via Online Neuron Balancing.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/JiangGHCLYGZ26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/jiang-yapeng
+  url: https://dblp.org/rec/conf/osdi/JiangGHCLYGZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 LLM%20inference%20venue%3ASOSP%3A:
 - author: Le Chen, Dahu Feng, Erhu Feng, Yingrui Wang, Rong Zhao, Yubin Xia, Pinjie
     Xu, Haibo Chen 0001
@@ -16128,6 +16649,72 @@ LLM%20inference%20streamid%3Ajournals%2Ftpds%3A:
     weight on A800 and A6000, respectively.'
   abstract_cn: ''
   related_code: ''
+- author: Dong Dong 0001, Chengzhang Wu, Zheng Chen 0023, Longchuan Yan, Jianing Niu,
+    Jun Yu, Zhicheng Ma, Jidong Zhai
+  title: 'EcoxPU: Autonomous Multi-Agent Orchestration for Energy-Efficient Disaggregated
+    LLM Inference on Heterogeneous xPUs.'
+  venue: IEEE Trans. Parallel Distributed Syst.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/tpds/DongWCYNYMZ26
+  doi: 10.1109/TPDS.2026.3732699
+  ee: https://doi.org/10.1109/TPDS.2026.3732699
+  url: https://dblp.org/rec/journals/tpds/DongWCYNYMZ26
+  abstract: Large Language Model (LLM) inference is increasingly served on disaggregated
+    clusters that combine different accelerator types, including NVIDIA GPUs, Huawei
+    Ascend NPUs, and Kunlunxin AI processors. We show that these heterogeneous xPUs
+    exhibit distinct energy-performance behaviors across inference phases and model
+    modules, so a fixed deployment can waste substantial energy even when latency
+    targets are met. This paper presents EcoxPU, an autonomous multi-agent framework
+    for energy-efficient disaggregated LLM inference. EcoxPU jointly coordinates Prefill-Decode
+    (PD) separation and Attention-Feed-Forward Network (FFN) disaggregation, assigning
+    compute-bound and memory-bound work to suitable devices while adapting frequency
+    and load placement at runtime. Evaluated on a heterogeneous cluster with NVIDIA
+    H100, Huawei Ascend 910B, and Kunlunxin P800, EcoxPU reduces energy consumption
+    by 31.9–45% (42% on average), while maintaining $\le$≤6% latency overhead and
+    $\le$≤2% perplexity variation. It also improves MoE-FFN utilization on Ascend
+    910B to 82.3%, and cross-domain transfer learning accelerates agent adaptation
+    by 2.67×.
+  abstract_cn: ''
+  related_code: ''
+- author: Jinxin Yu, Lei Wang 0222, Mengdi Wang 0004, Huawei Li 0001, Yinhe Han 0001,
+    Xiaowei Li 0001, Hui Li 0006, Kai Zhang 0016, Ying Wang 0001
+  title: 'Chat-Fusion: An Efficient Batch Inference System for Cloud LLMs Serving.'
+  venue: IEEE Trans. Parallel Distributed Syst.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/tpds/YuWWLHLLZW26
+  doi: 10.1109/TPDS.2026.3734339
+  ee: https://doi.org/10.1109/TPDS.2026.3734339
+  url: https://dblp.org/rec/journals/tpds/YuWWLHLLZW26
+  abstract: Batch processing is useful for optimizing the utilization of various hardware
+    resources, such as GPUs, CPUs, and other specialized accelerators, and is also
+    important for improving the throughput of LLM serving. Many research works have
+    been conducted for better batching and scheduling policies for the efficiency
+    of cloud LLM serving systems, enhancing data locality and resource utility. In
+    our analysis of actual cloud LLM traces, we observed substantial computational
+    and memory inefficiencies when handling batches of simultaneous user prompts.
+    This inefficiency arises from padding and representation-equivalent tokens across
+    prompts, which can lead to repeated or unnecessary operations. Existing LLM inference
+    systems ignored such optimization opportunities offered by redundant tokens in
+    the batch, resulting in a large amount of redundant computation and storage, especially
+    the waste of KV cache memory, which severely limits the batch size and fails to
+    fully utilize the potential of parallel computing in GPUs. To address these problems,
+    we build Chat-Fusion, an efficient redundancy-free batch inference system. At
+    the scheduling level, Chat-Fusion includes (1) a dynamic batching strategy that
+    avoids padding and misalignment due to varied prompt length, (2) a runtime for
+    clustering tokens into a repetition-free dense format and an indexing mechanism
+    for prompt restoration, and (3) a compact KV-cache layout strategy that avoids
+    fragmentation. At the execution level, since the inference process is changed
+    by compression, we reimplemented the necessary transformer and KV-cache operations
+    to realize high-efficiency, redundancy-free LLM computation on condensed input
+    requests. Our evaluation shows that at the same latency, Chat-Fusion improves
+    the throughput of popular LLMs by $1.1-3.4\times$1.1-3.4× compared to other state-of-the-art
+    inference systems, such as ORCA and vLLM.
+  abstract_cn: ''
+  related_code: ''
 LLM%20inference%20streamid%3Ajournals%2Ftacl%3A: []
 LLM%20inference%20streamid%3Ajournals%2Fcoling%3A: []
 LLM%20inference%20streamid%3Ajournals%2Fjmlr%3A: []
@@ -16450,6 +17037,51 @@ model%20serving%20venue%3AICLR%3A:
     10 samples per prompt. We then apply this test to commercial inference APIs from
     Summer 2024 for four Llama models, finding that 11 out of 31 endpoints serve different
     distributions than reference weights released by Meta.'
+  abstract_cn: ''
+  related_code: ''
+- author: Youhe Jiang, Fangcheng Fu, Wanru Zhao, Stephan Rabanser, Jintao Zhang, Nicholas
+    D. Lane, Binhang Yuan
+  title: 'Cascadia: An Efficient Cascade Serving System for Large Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/JiangFZRZLY26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b76105b94a8c1286c860ad885ec588f1-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/JiangFZRZLY26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Qi Li, Junpan Wu, Xiang Liu 0001, Yuxin Wang 0003, Zeyu Li 0006, Zhenheng
+    Tang, Yuhan Chen 0008, Shaohuai Shi, Xiaowen Chu 0001
+  title: 'Reasoning Language Model Inference Serving Unveiled: An Empirical Study.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiWLWLTCSC26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a741b3864dbe6f0f588f2bb2a97e5e8e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiWLWLTCSC26
+  abstract: 'The reasoning large language model (RLLM) has been proven competitive
+    in solving complex reasoning tasks such as mathematics, coding, compared to general
+    LLM. However, the serving performance and behavior of RLLM remains unexplored,
+    which may undermine the deployment and utilization of RLLM in real-world scenario.
+    To close this gap, in this paper, we conduct a comprehensive study of RLLM service.
+    We first perform a pilot study on comparing the serving performance between RLLM
+    and traditional LLM and reveal that there are several distinct differences regarding
+    serving behavior: (1) significant memory usage and fluctuations; (2) straggler
+    requests; (3) adaptive running time; (4) domain preference. Then we further investigate
+    whether existing inference optimization techniques are valid for RLLM. Our main
+    takeaways are that model quantization methods and speculative decoding can improve
+    service system efficiency with small compromise to RLLM accuracy, while prefix
+    caching, KV cache quantization may even degrade accuracy or serving performance
+    for small RLLM. Lastly, we conduct evaluation under real world workload modeled
+    by Gamma distribution to verify our findings. Empirical results of real world
+    workload evaluation across different dataset are aligned with our main findings
+    regarding RLLM serving. We hope our work can provide the research community and
+    industry with insights to advance RLLM inference serving.'
   abstract_cn: ''
   related_code: ''
 model%20serving%20venue%3AAAAI%3A:
@@ -16868,6 +17500,20 @@ model%20serving%20venue%3AOSDI%3A:
     results on production workloads show that AlpaServe can process requests at up
     to 10x higher rates or 6x more burstiness while staying within latency constraints
     for more than 99% of requests.
+  abstract_cn: ''
+  related_code: ''
+- author: Zhiqiang Xie, Ziyi Xu, Mark Zhao, Yuwei An, Vikram Sharma Mailthody, Scott
+    A. Mahlke, Michael Garland, Christos Kozyrakis
+  title: 'Strata: Hierarchical Context Caching for Long Context Language Model Serving.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/XieXZAMMGK26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/xie-zhiqiang
+  url: https://dblp.org/rec/conf/osdi/XieXZAMMGK26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 model%20serving%20venue%3ASOSP%3A:
@@ -21107,6 +21753,363 @@ LLM%20training%20venue%3AICLR%3A:
   ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/3ca0956ae9d29ab4e009cf9418561bd0-Abstract-Conference.html
   url: https://dblp.org/rec/conf/iclr/ZhangWWCYLW26
   abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Shane Bergsma, Bin Claire Zhang, Nolan Dey, Shaheer Muhammad, Gurpreet Gosal,
+    Joel Hestness
+  title: 'Scaling with Collapse: Efficient and Predictable Training of LLM Families.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/BergsmaZDMGH26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b396d8821d3ac740db8b887b5eda6f18-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/BergsmaZDMGH26
+  abstract: 'Effective LLM training depends on predictable scaling of key quantities
+    -- such as final loss and optimal hyperparameters -- with model and dataset size.
+    Qiu et al. (2025) recently showed that this predictability can extend beyond scalars:
+    whole training loss curves can *collapse* onto a universal trajectory after a
+    simple normalization. What remains unclear is whether this phenomenon persists
+    for LLM families trained under *practical scaling recipes*, where width, depth,
+    learning rate, batch size, and weight decay are scaled jointly. We show that it
+    does: loss curves collapse across scales precisely when optimization hyperparameters
+    are set optimally for the given data budget, in accordance with recent empirical
+    scaling laws. Collapse therefore emerges as a signature of compute-efficient training.
+    We demonstrate two applications at scale: (1) deviation-from-collapse provides
+    a sensitive, early diagnostic of training pathologies, and (2) predictability
+    of collapsed curves enables early stopping in large-scale hyperparameter tuning.
+    Finally, we train a competitive LLM family, *Celerity*, using these insights,
+    establishing collapse as an effective tool for developing efficient LLMs.'
+  abstract_cn: ''
+  related_code: ''
+- author: Rachit Bansal, Aston Zhang, Rishabh Tiwari, Lovish Madaan, Sai Surya Duvvuri,
+    Devvrit Khatri, David Brandfonbrener, David Alvarez-Melis, Prajjwal Bhargava,
+    Mihir Sanjay Kale, Samy Jelassi
+  title: 'Let''s (not) just put things in Context: Test-time Training for Long-context
+    LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/BansalZTMDKBABK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b619cd6dcc986856b8a8da2b08d89396-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/BansalZTMDKBABK26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Changxin Tian, Jiapeng Wang, Qian Zhao 0021, Kunlong Chen, Jia Liu, Ziqi
+    Liu, Jiaxin Mao, Xin Zhao 0018, Zhiqiang Zhang 0012, Jun Zhou 0011
+  title: 'WSM: Decay-Free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/TianWZCLLMZZZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/da07cfa60cc883c5ee94ba899383bb6d-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/TianWZCLLMZZZ26
+  abstract: Recent advances in learning rate (LR) scheduling have demonstrated the
+    effectiveness of decay-free approaches that eliminate the traditional decay phase
+    while maintaining competitive performance. Model merging techniques have emerged
+    as particularly promising solutions in this domain. We present Warmup-Stable and
+    Merge (WSM), a general framework that establishes a formal connection between
+    learning rate decay and model merging. WSM provides a unified theoretical foundation
+    for emulating various decay strategies-including cosine decay, linear decay and
+    inverse square root decay-as principled model averaging schemes, while remaining
+    fully compatible with diverse optimization methods. Through extensive experiments,
+    we identify merge duration-the training window for checkpoint aggregation-as the
+    most critical factor influencing model performance, surpassing the importance
+    of both checkpoint interval and merge quantity. Our framework consistently outperforms
+    the widely-adopted Warmup-Stable-Decay (WSD) approach across multiple benchmarks,
+    achieving significant improvements of +3.5% on MATH, +2.9% on HumanEval, and +5.5%
+    on MMLU-Pro. The performance advantages extend to supervised fine-tuning scenarios,
+    highlighting WSM's potential for long-term model refinement.
+  abstract_cn: ''
+  related_code: ''
+- author: Yaochen Zhu, Harald Steck, Dawen Liang, Yinhan He, Vito Ostuni, Jundong
+    Li, Nathan Kallus
+  title: 'Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement
+    Learning.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhuSLHOLK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/fb8f2d4e90018c0fae060dff09a91ce3-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhuSLHOLK26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Henry Conklin, Tom Hosking, Yi Chern Tan, Jonathan D. Cohen 0003, Sarah-Jane
+    Leslie, Thomas L. Griffiths 0001, Max Bartolo, Seraphina Goldfarb-Tarrant
+  title: Learning is Forgetting; LLM Training As Lossy Compression.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ConklinHTCLGBG26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/9521209996f5a0e375b3d4f1878c42b9-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ConklinHTCLGBG26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Shane Bergsma, Nolan Dey, Joel Hestness
+  title: Predicting Training Re-evaluation Curves Enables Effective Data Curriculums
+    for LLMs.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/BergsmaDH26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bff09ce4b210b185a265c9bcd58048bb-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/BergsmaDH26
+  abstract: Data curriculums have become central to successful LLM training, yet principles
+    governing optimal data placement remain unclear. We introduce the *training re-evaluation
+    curve (TREC)*, a diagnostic that retrospectively evaluates training batches *using
+    the final model weights*. The TREC characterizes how well a trained model retains
+    training data as a function of *when* the data was encountered during training.
+    Analyzing TRECs for models from 111M to 3.9B parameters, we show that placing
+    high-quality data at low points on the TREC significantly improves performance.
+    Importantly, while a TREC is initially observable only after training, we demonstrate
+    it can be *predicted in advance* from AdamW's implicit EMA coefficients, enabling
+    proactive curriculum design. By predicting TRECs for published training recipes,
+    we explain prior ablations and reveal suboptimal data placements. We also align
+    high-quality data with TREC minima in order to improve continual pre-training
+    of a 3.9B-parameter LLM trained on 900B tokens.
+  abstract_cn: ''
+  related_code: ''
+- author: Xinyi Wan, Penghui Qi, Guangxing Huang, Chaoyi Ruan, Min Lin, Jialin Li
+    0001
+  title: Revisiting Parameter Server in LLM Post-Training.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/WanQHRLL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e372bfe389adbf742a759396f0170356-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/WanQHRLL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Wanru Zhao, Yihong Chen, Yuzhi Tang, Wentao Ma, Shengchao Hu, Shell Xu Hu,
+    Alex Iacob, Abhinav Mehrotra, Nicholas D. Lane
+  title: 'Rethinking Data Curation in LLM Training: Online Reweighting Offers Better
+    Generalization than Offline Methods.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhaoCTMHHIML26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b77e87be2a7caca996da3c79191e2e88-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhaoCTMHHIML26
+  abstract: 'Data curation is a critical yet under-explored area in large language
+    model (LLM) training. Existing methods, such as data selection and mixing, operate
+    in an offline paradigm, detaching themselves from training. This separation introduces
+    engineering overhead and makes the curation brittle: the entire pipeline must
+    be re-run under model/task shifts. Moreover, offline methods alter data size through
+    hard filtering or resampling, often sacrificing data diversity and harming generalization.
+    We propose to rethink data curation as an online reweighting problem, where sample
+    importance is dynamically adjusted during training via loss weighting rather than
+    static pre-processing. Specifically, we introduce ADAPT (Adaptive Data reweighting
+    for Pretraining and FineTuning), a dynamic online framework that reweights training
+    samples with adaptive per-sample learning rates guided by similarity-based quality
+    signals, without changing the number of training samples. Unlike offline methods
+    that enforce a static data distribution, ADAPT acts as an implicit curriculum
+    learner, progressively shifting focus from coarse-grained patterns to fine-grained
+    semantic distinctions as the model evolves. Experiments on both instruction tuning
+    and large-scale pretraining show that ADAPT consistently outperforms offline selection/mixing
+    and prior online methods, achieving stronger cross-benchmark generalization under
+    equal FLOPs.'
+  abstract_cn: ''
+  related_code: ''
+- author: Xinwei Qiang, Hongmin Chen, Shixuan Sun, Jingwen Leng, Xin Liu 0086, Minyi
+    Guo
+  title: 'DASH: Deterministic Attention Scheduling for High-throughput Reproducible
+    LLM Training.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/QiangCSLLG26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea2d9874341c7434707ca897daaf0616-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/QiangCSLLG26
+  abstract: 'Determinism is indispensable for reproducibility in large language model
+    (LLM) training, yet it often exacts a steep performance cost. In widely used attention
+    implementations such as FlashAttention-3, the deterministic backward pass can
+    incur up to a 37.9% throughput reduction relative to its non-deterministic counterpart,
+    primarily because gradient accumulation operations must be serialized to guarantee
+    numerical consistency. This performance loss stems from suboptimal scheduling
+    of compute and gradient-reduction phases, leading to significant hardware underutilization.
+    To address this challenge, we formulate the backward pass of deterministic attention
+    as a scheduling problem on a Directed Acyclic Graph (DAG) and derive schedules
+    that minimize the critical path length. Building on this formulation, we present
+    DASH (Deterministic Attention Scheduling for High-Throughput), which encapsulates
+    two complementary scheduling strategies: (i) Descending Q-Tile Iteration, a reversed
+    query-block traversal that shrinks pipeline stalls in causal attention, and (ii)
+    Shift Scheduling, a theoretically optimal schedule within our DAG model that reduces
+    pipeline stalls for both full and causal masks. Our empirical evaluations on NVIDIA
+    H800 GPUs demonstrate that DASH narrows the performance gap of deterministic attention.
+    The proposed strategies improve the throughput of the attention backward pass
+    by up to 1.28$\times$ compared to the baseline, significantly advancing the efficiency
+    of reproducible LLM training. Our code is open-sourced at https://github.com/SJTU-Liquid/deterministic-FA3.'
+  abstract_cn: ''
+  related_code: https://github.com/SJTU-Liquid/deterministic-FA3
+- author: Shigeng Wang, Chao Li, Yangyuxuan Kang, Jiawei Fan, Zhonghong Ou, Anbang
+    Yao
+  title: 'SliderQuant: Accurate Post-Training Quantization for LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/WangLKFOY26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b08ac1692309611b6f1adce96e96816f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/WangLKFOY26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Wenhao Li 0001, Daohai Yu, Gen Luo, Yuxin Zhang 0002, Yifan Wu, Jiaxin Liu
+    0002, Ziyang Gong, Zimu Liao, Fei Chao 0001, Rongrong Ji
+  title: 'Out of the Memory Barrier: A Highly Memory-Efficient Training System for
+    LLMs with Million-Token Contexts.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiYLZWLGLCJ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b528459c99e929718a7d7e1697253d7f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiYLZWLGLCJ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Ji Zhao, Shitong Shao, Yufei Gu, Xun Zhou, Liang Xiang, Zeke Xie
+  title: 'Late-to-Early Training: LET LLMs Learn Earlier, So Faster and Better.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhaoSGZXX26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0251e494a7e75d59e06d37e646f46b7-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhaoSGZXX26
+  abstract: 'As Large Language Models (LLMs) achieve remarkable empirical success
+    through scaling model and data size, pretraining has become increasingly critical
+    yet computationally prohibitive, hindering rapid development. Despite the availability
+    of numerous pretrained LLMs developed at significant computational expense, a
+    fundamental real-world question remains underexplored: \textit{Can we leverage
+    existing small pretrained models to accelerate the training of larger models?}
+    In this paper, we propose a Late-to-Early Training (LET) paradigm that enables
+    LLMs to explicitly learn later knowledge in earlier steps and earlier layers.
+    The core idea is to guide the early layers of an LLM during early training using
+    representations from the late layers of a pretrained (i.e. late training phase)
+    model. We identify two key mechanisms that drive LET''s effectiveness: late-to-early-step
+    learning and late-to-early-layer learning. These mechanisms significantly accelerate
+    training convergence while robustly enhancing both language modeling capabilities
+    and downstream task performance, enabling faster training with superior performance.
+    Extensive experiments on 1.4B and 7B parameter models demonstrate LET''s efficiency
+    and effectiveness. Notably, when training a 1.4B LLM on the Pile dataset, our
+    method achieves up to 1.6$\times$ speedup with nearly 5\% improvement in downstream
+    task accuracy compared to standard training, even when using a pretrained model
+    with 10$\times$ fewer parameters than the target model.'
+  abstract_cn: ''
+  related_code: ''
+- author: Wenjing Wu, Yingtao Zhang, Jialin Zhao 0004, Carlo Vittorio Cannistraci
+  title: Alignment-Enhanced Integration of Connectivity and Spectral Sparsity in Dynamic
+    Sparse Training of LLM.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/WuZZC26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f0666ac2771a39f43b483086ffee8d37-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/WuZZC26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Shulin Huang, Yiran Ding, Junshu Pan, Yue Zhang 0004
+  title: 'Beyond English-Centric Training: How Reinforcement Learning Improves Cross-Lingual
+    Reasoning in LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuangDPZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/9320df227557d00ce68f1b8b07ea2d49-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuangDPZ26
+  abstract: 'Enhancing the complex reasoning capabilities of Large Language Models
+    (LLMs) attracts widespread attention. While reinforcement learning (RL) has shown
+    superior performance for improving complex reasoning, its impact on cross-lingual
+    generalization compared to Supervised Fine-Tuning (SFT) remains unexplored. We
+    present the first systematic investigation into cross-lingual reasoning generalization
+    of RL and SFT. Using Qwen2.5-3B-Base as our foundation model, we conduct experiments
+    on diverse multilingual reasoning benchmarks, including math reasoning, commonsense
+    reasoning, and scientific reasoning. Our investigation yields two significant
+    findings: (1) Tuning with RL not only achieves higher accuracy but also demonstrates
+    substantially stronger cross-lingual generalization capabilities compared to SFT.
+    (2) RL training on non-English data yields better overall performance and generalization
+    than training on English data, which is not observed with SFT. Furthermore, through
+    comprehensive mechanistic analyses, we explore the underlying factors of RL''s
+    superiority and generalization across languages. Our results provide compelling
+    evidence that RL enables the model with more robust reasoning strategies, offering
+    crucial guidance for more equitable and effective multilingual reasoning.'
+  abstract_cn: ''
+  related_code: ''
+- author: Yuxiao Qu, Anikait Singh, Yoonho Lee 0001, Amrith Setlur, Russ Salakhutdinov,
+    Chelsea Finn, Aviral Kumar
+  title: 'RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/QuSLSSFK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ef7f6a2f18415e0e89edf50def91ecb6-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/QuSLSSFK26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Qinyan Zhang, Xinping Lei, Ruijie Miao, Yu Fu, Haojie Fan, Le Chang, Jiafan
+    Hou, Dingling Zhang, Zhongfei Hou, Ziqiang Yang, Changxin Pu, Fei Hu, Jingkai
+    Liu, Jiaheng Liu, Tong Yang 0003, Zaiyuan Wang, Ge Zhang 0009, Xinjie Chen, Jianpeng
+    Jiao, Wenhao Huang 0001
+  title: 'Inverse IFEval: Can LLMs Unlearn Stubborn Training Conventions to Follow
+    Real Instructions?'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhangLMFFCHZHYP26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d1a1e8713fcd5626656553c82f7c3b26-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhangLMFFCHZHYP26
+  abstract: Large Language Models (LLMs) achieve strong performance on diverse tasks
+    but often exhibit cognitive inertia, struggling to follow instructions that conflict
+    with the standardized patterns learned during supervised fine-tuning (SFT). To
+    evaluate this limitation, we propose Inverse IFEval, a benchmark that measures
+    models Counter-intuitive Abilitytheir capacity to override training-induced biases
+    and comply with adversarial instructions. Inverse IFEval introduces eight types
+    of such challenges, including Question Correction, Intentional Textual Flaws,
+    Code without Comments, and Counterfactual Answering. Using a human-in-the-loop
+    pipeline, we construct a dataset of 1012 high-quality Chinese and English questions
+    across 23 domains, evaluated under an optimized LLM-as-a-Judge framework. Experiments
+    on existing leading LLMs demonstrate the necessity of our proposed Inverse IFEval
+    benchmark. Our findings emphasize that future alignment efforts should not only
+    pursue fluency and factual correctness but also account for adaptability under
+    unconventional contexts. We hope that Inverse IFEval serves as both a diagnostic
+    tool and a foundation for developing methods that mitigate cognitive inertia,
+    reduce overfitting to narrow patterns, and ultimately enhance the instruction-following
+    reliability of LLMs in diverse and unpredictable real-world scenarios.
   abstract_cn: ''
   related_code: ''
 LLM%20training%20venue%3AAAAI%3A:
@@ -25883,6 +26886,54 @@ LLM%20training%20venue%3ACVPR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Qi Qiu, Xuan Wu, Jiawei Peng, Yuan Miao 0001, Xu Yang 0002, Yanlong Du
+  title: 'TVHighlights: LLM-Guided Human-Free Collaborative Training for Video Highlight
+    Detection in Movies and TV Dramas.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/QiuWPMYD26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_TVHighlights_LLM-Guided_Human-Free_Collaborative_Training_for_Video_Highlight_Detection_in_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/QiuWPMYD26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Soumyaratna Debnath, Bui Duc Manh, Zinan Liu, Lin Wang 0025
+  title: 'LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language
+    Models.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/DebnathMLW26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Debnath_LLMind_Bio-inspired_Training-free_Adaptive_Visual_Representations_for_Vision-Language_Models_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/DebnathMLW26
+  abstract: Vision-Language Models (VLMs) typically assume a uniform spatial fidelity
+    across the entire field of view of visual inputs, dedicating equal precision to
+    even the uninformative regions. By contrast, human vision is neither uniform nor
+    static; it is adaptive, selective, and resource-efficient. In light of this, we
+    present the first systematic analysis of bio-inspired visual representation methods,
+    providing insights for more efficient and adaptive VLMs. We propose LLMind (Looking
+    Like the Mind), a novel training-free framework that mimics foveated encoding
+    and cortical magnification in human vision to achieve adaptive, efficient representations
+    for VLMs under tight pixel budgets. Our key idea is to explore a Bio-inspired
+    Adaptive Sampling Strategy (BASS), enabling a Mobius-parameterized module that
+    performs non-uniform sampling while preserving global scene structure. On top
+    of BASS, we introduce closed-loop semantic feedback (CSF) via test-time adaptation
+    to align perceptual saliency with textual information from the frozen VLM. We
+    evaluate LLMind against uniform and other sampling baselines across diverse scene-level
+    and region-guided visual question answering benchmarks. The results show dramatic
+    gains, with average improvements of +20% on VQAv2, +38% on Seed-Bench, and +37%
+    on A-OKVQA compared to uniform sampling under tight pixel budgets. More surprisingly,
+    LLMind retains up to 82%, 92%, and 97% of the full-resolution performance using
+    only 1%, 3%, and 5% of the pixels, respectively. Moreover, LLMind is lightweight,
+    plug-and-play, and compatible with existing VLMs without requiring architectural
+    changes.
+  abstract_cn: ''
+  related_code: ''
 LLM%20training%20venue%3AICCV%3A:
 - author: Jeongseok Hyun, Sukjun Hwang, Su Ho Han, Taeoh Kim, Inwoong Lee, Dongyoon
     Wee, Joon-Young Lee, Seon Joo Kim, Minho Shim
@@ -26006,7 +27057,71 @@ LLM%20training%20venue%3AECCV%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
-LLM%20training%20venue%3AOSDI%3A: []
+LLM%20training%20venue%3AOSDI%3A:
+- author: Wenxin Zheng, Wenxiao Wang, Yun Zhang, Mingcong Han, Bin Xu, Jinyu Gu 0001,
+    Xingda Wei, Haibo Chen 0001, Zuquan Song, Gaohong Liu, Yucheng Nie, Zhe Nan, Zhuolin
+    Zheng, Huan Yu, Shuguang Wang, Ziming Zhou, Hang Zhu, Wencong Xiao, Xin Liu
+  title: 'SDCs in the Wild: Characterizing and Diagnosing SDC-Defective GPUs in Production
+    LLM Training (Operational Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/ZhengWZHXGWCSLN26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/zheng
+  url: https://dblp.org/rec/conf/osdi/ZhengWZHXGWCSLN26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Kinman Lei, Liyan Zheng 0001, Xiang Li, Hongmin Chen, Yun Zhang, Gaohong
+    Liu, Zuquan Song, Zixuan Ma, Zhiyu Xue, Minghui Yu, Shuguang Wang, Wencong Xiao,
+    Haibin Lin, Yuyang Jin 0001, Jidong Zhai, Bo Liu, Xin Liu 0086
+  title: 'Safeguarding LLM Training at Scale: Online SDC Detection and Insights from
+    35 Million GPU Hours.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/LeiZLCZLSMXYWXL26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/lei
+  url: https://dblp.org/rec/conf/osdi/LeiZLCZLSMXYWXL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Luofan Chen, Chenhan Wang, Weidong Zhang, Jinxin Chi, Hequan Zhang, Zanbo
+    Wang, Chenyuan Wang, Lishu Luo, Sijin Wu, Junqi Hu, Jun Wang 0012, Cheng Chen,
+    Lixin Huang, Liyang Zhao, Yong Tian, Jun Guo, Youhui Bai, Wencong Xiao, Kang Chen,
+    Cheng Li
+  title: 'Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale
+    LLM Pre-Training (Operational Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/ChenWZCZWWLWHWC26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/chen-luofan
+  url: https://dblp.org/rec/conf/osdi/ChenWZCZWWLWHWC26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Ziming Zhou, Yinjie Zhao, Hang Zhu, Wenxiao Wang, Zhihao Bai, Yun Zhang,
+    Shuguang Wang, Haibin Lin, Peng Huang
+  title: 'OpGuard: Bitwise Alignment for Precise and General Debugging of Production
+    LLM Training.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/ZhouZZWBZWLH26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/zhou-ziming
+  url: https://dblp.org/rec/conf/osdi/ZhouZZWBZWLH26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 LLM%20training%20venue%3ASOSP%3A:
 - author: Yangtao Deng, Lei Zhang, Qinlong Wang, Xiaoyun Zhi, Xinlei Zhang, Zhuo Jiang,
     Haohan Xu, Lei Wang, Zuquan Song, Gaohong Liu, Yang Bai, Shuguang Wang, Wencong
@@ -26758,7 +27873,36 @@ LLM%20training%20streamid%3Ajournals%2Ftpds%3A:
 LLM%20training%20streamid%3Ajournals%2Ftacl%3A: []
 LLM%20training%20streamid%3Ajournals%2Fcoling%3A: []
 LLM%20training%20streamid%3Ajournals%2Fjmlr%3A: []
-LLM%20training%20streamid%3Ajournals%2Fpami%3A: []
+LLM%20training%20streamid%3Ajournals%2Fpami%3A:
+- author: Komal Kumar, Tajamul Ashraf, Omkar Thawakar, Rao Muhammad Anwer, Hisham
+    Cholakkal, Mubarak Shah, Ming-Hsuan Yang 0001, Phillip H. S. Torr, Fahad Shahbaz
+    Khan, Salman Khan 0001
+  title: 'LLM Post-Training: A Deep Dive Into Reasoning Large Language Models.'
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/pami/KumarATACSYTKK26
+  doi: 10.1109/TPAMI.2026.3720414
+  ee: https://doi.org/10.1109/TPAMI.2026.3720414
+  url: https://dblp.org/rec/journals/pami/KumarATACSYTKK26
+  abstract: Large Language Models (LLMs) have transformed the natural language processing
+    landscape and brought to life diverse applications. Pretraining on vast web-scale
+    data has laid the foundation for these models, yet the research community is now
+    increasingly shifting focus toward post-training techniques to achieve further
+    breakthroughs. While pretraining provides a broad linguistic foundation, post-training
+    methods enable LLMs to refine their knowledge, improve reasoning, enhance factual
+    accuracy, and align more effectively with user intents and ethical considerations.
+    Fine-tuning, reinforcement learning, and test-time scaling have emerged as critical
+    strategies for optimizing LLMs performance, ensuring robustness, and improving
+    adaptability across various real-world tasks. This survey provides a systematic
+    exploration of post-training methodologies, analyzing their role in refining LLMs
+    beyond pretraining, addressing key challenges such as catastrophic forgetting,
+    reward hacking, and inference-time trade-offs. We highlight emerging directions
+    in model alignment, scalable adaptation, and inference-time reasoning, and outline
+    future research directions.
+  abstract_cn: ''
+  related_code: ''
 LLM%20training%20streamid%3Ajournals%2Ftois%3A: []
 LLM%20training%20streamid%3Ajournals%2Ftnn%3A: []
 LLM%20training%20streamid%3Ajournals%2Fai%3A: []
@@ -27589,6 +28733,91 @@ LLM%20serving%20venue%3AOSDI%3A:
     of LLM-based applications. Extensive evaluations demonstrate that Parrot can achieve
     up to an order-of-magnitude improvement for popular and practical use cases of
     LLM applications.
+  abstract_cn: ''
+  related_code: ''
+- author: Guangda Liu, Wenhao Chen, Chengwei Li, Zhenyu Ning, Jing Lin, Yiwu Yao,
+    Quan Chen 0002, Shixuan Sun, Jieru Zhao, Minyi Guo
+  title: 'ECHO: Efficient KV Cache Offloading with Lossless Prefetching for Serving
+    Native Sparse Attention LLMs.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/LiuCLNLYCSZG26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/liu-guangda
+  url: https://dblp.org/rec/conf/osdi/LiuCLNLYCSZG26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Shan Yu 0001, Yifan Qiao 0002, Mingyuan Ma, Yangmin Li 0002, Shuo Yang 0011,
+    Xinyuan Tong, Yang Wang 0009, Zhiqiang Xie, Yuwei An, Shiyi Cao, Ke Bao, Deepak
+    Vij, Xiaoning Ding, Yichen Wang, Qingda Lu, Zhong Wang, Gao Gao, Harry Xu 0001,
+    Junyi Shu, Jiarong Xing, Ying Sheng 0007
+  title: 'Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/YuQMLYTWXACBVDW26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/yu-shan
+  url: https://dblp.org/rec/conf/osdi/YuQMLYTWXACBVDW26
+  abstract: Inference providers must maintain availability for many LLMs, including
+    low-volume but essential models, making resource efficiency increasingly important
+    as token prices fall. Analysis of production traces reveals a dynamic bursty-group
+    pattern in which sets of models become active together and shift over time; existing
+    space- and time-sharing approaches lack principled mechanisms to adapt to this
+    variability, forcing trade-offs between SLO adherence and efficiency. We observe
+    that elastic memory allocation can unify spatial and temporal sharing. Based on
+    this insight, we have developed Prism, a memory-centric LLM co-serving framework
+    that applies memory ballooning to reclaim memory across models and support both
+    forms of sharing under a single scheme. Prism's balloon driver, referred to as
+    kvcached, has been open-sourced at https://github.com/ovg-project/kvcached, and
+    deployed in production environments across 10K+ GPUs.
+  abstract_cn: ''
+  related_code: https://github.com/ovg-project/kvcached
+- author: Jiangsu Du, Hongbin Zhang 0006, Taosheng Wei, Zhenyi Zheng, Jiazhi Jiang,
+    Kaiyi Wu, Zhiguang Chen 0001, Yutong Lu
+  title: Efficient LLM Serving on Commodity GPU Clusters with Data-Reduced Cross-Instance
+    Orchestration.
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/DuZWZJWCL26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/du
+  url: https://dblp.org/rec/conf/osdi/DuZWZJWCL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Xiaozhe Yao, Youhe Jiang, Ilia Badanin, Qinghao Hu 0004, Robert Matthew
+    Smith, Binhang Yuan, Imanol Schlag, Eiko Yoneki, Ana Klimovic
+  title: 'OpenTela: Unifying Decentralized Computing Resources for Heterogeneous LLM
+    Serving (Operational Systems).'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/YaoJBHSYSYK26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/yao
+  url: https://dblp.org/rec/conf/osdi/YaoJBHSYSYK26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Soonjae Hwang, Jeongseob Ahn
+  title: Revisiting Pipeline Parallelism for LLM Serving.
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/HwangA26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/hwang
+  url: https://dblp.org/rec/conf/osdi/HwangA26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 LLM%20serving%20venue%3ASOSP%3A:
@@ -29673,6 +30902,56 @@ LLM%20system%20venue%3AICLR%3A:
     reducing the reliance on human labor, complementing current TSQA evaluation approaches
     that largely center on Wikipedia/Wikidata by enabling LLM evaluation on application-specific
     data.
+  abstract_cn: ''
+  related_code: ''
+- author: Brendan Leigh Ross, Noël Vouitsis, Atiyeh Ashari Ghomi, Rasa Hosseinzadeh,
+    Ji Xin, Zhaoyan Liu, Yi Sui 0001, Shiyi Hou, Kin Kwan Leung, Gabriel Loaiza-Ganem,
+    Jesse C. Cresswell
+  title: 'Textual Bayes: Quantifying Prompt Uncertainty in LLM-Based Systems.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/RossVGHXLSHLLC26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/RossVGHXLSHLLC26
+  abstract: Although large language models (LLMs) are becoming increasingly capable
+    of solving challenging real-world tasks, accurately quantifying their uncertainty
+    remains a critical open problem--one that limits their applicability in high-stakes
+    domains. This challenge is further compounded by the closed-source, black-box
+    nature of many state-of-the-art LLMs. Moreover, LLM-based systems can be highly
+    sensitive to the prompts that bind them together, which often require significant
+    manual tuning (i.e., prompt engineering). In this work, we address these challenges
+    by viewing LLM-based systems through a Bayesian lens. We interpret prompts as
+    textual parameters in a statistical model, allowing us to use a small training
+    dataset to perform Bayesian inference over these prompts. This novel perspective
+    enables principled uncertainty quantification over both the model's textual parameters
+    and its downstream predictions, while also incorporating prior beliefs about these
+    parameters expressed in free-form text. To perform Bayesian inference--a difficult
+    problem even for well-studied data modalities--we introduce Metropolis-Hastings
+    through LLM Proposals (MHLP), a novel Markov chain Monte Carlo (MCMC) algorithm
+    that combines prompt optimization techniques with standard MCMC methods. MHLP
+    is a turnkey modification to existing LLM pipelines, including those that rely
+    exclusively on closed-source models. Empirically, we demonstrate that our method
+    yields improvements in both predictive accuracy and uncertainty quantification
+    (UQ) on a range of LLM benchmarks and UQ tasks. More broadly, our work demonstrates
+    a viable path for incorporating methods from the rich Bayesian literature into
+    the era of LLMs, paving the way for more reliable and calibrated LLM-based systems.
+  abstract_cn: ''
+  related_code: ''
+- author: Kibum Kim 0001, Sein Kim, Hongseok Kang, Jiwan Kim, Heewoong Noh, Yeonjun
+    In, Kanghoon Yoon, Jinoh Oh, Julian J. McAuley, Chanyoung Park 0001
+  title: Token-Efficient Item Representation via Images for LLM Recommender Systems.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KimKKKNIYOMP26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/951690f8dae19c76394404540b7ca734-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KimKKKNIYOMP26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 LLM%20system%20venue%3AAAAI%3A:
@@ -39574,6 +40853,262 @@ efficient%20language%20model%20venue%3AICLR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Hyesung Jeon, Seojune Lee, Beomseok Kang, Yulhwa Kim, Jae-Joon Kim
+  title: 'QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient
+    Fine-Tuning on Large Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/JeonLKKK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e468a76212a58c1af94a3d235151944a-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/JeonLKKK26
+  abstract: The demand for efficient deployment of large language models (LLMs) has
+    driven interest in quantization, which reduces inference cost, and parameter-efficient
+    fine-tuning (PEFT), which lowers training overhead. This motivated the development
+    of quantization-aware PEFT to produce accurate yet efficient quantized models.
+    In this setting, reducing quantization error prior to fine-tuning is crucial for
+    achieving high model accuracy. However, existing methods that rely on low-rank
+    adaptation suffer from limited representational capacity. Recent Fourier-related
+    transform (FT)-based adapters offer greater representational power than low-rank
+    adapters, but their direct integration into quantized models often results in
+    ineffective error reduction and increased computational overhead. To overcome
+    these limitations, we propose QWHA, a method that integrates FT-based adapters
+    into quantized models by employing the Walsh-Hadamard Transform (WHT) as the transform
+    kernel, together with a novel adapter initialization scheme incorporating adaptive
+    parameter selection and value refinement. We demonstrate that QWHA effectively
+    mitigates quantization errors while facilitating fine-tuning, and that its design
+    substantially reduces computational cost. Experimental results show that QWHA
+    consistently outperforms baselines in low-bit quantization accuracy and achieves
+    significant training speedups over existing FT-based adapters. The code is available
+    at https://github.com/vantaa89/qwha.
+  abstract_cn: ''
+  related_code: https://github.com/vantaa89/qwha
+- author: Liangwei Yang, Yuhui Xu 0002, Juntao Tan, Doyen Sahoo, Silvio Savarese,
+    Caiming Xiong, Huan Wang 0016, Shelby Heinecke
+  title: Entropy-Based Block Pruning for Efficient Large Language Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/YangXTSSXWH26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9619dd0f0d54a5cf7734add1dc38cd1-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/YangXTSSXWH26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Haiyu Wang, Yutong Wang, Jack Jiang, Sai Qian Zhang
+  title: 'WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of
+    Low-Precision Vision-Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/WangWJZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79f5871643773a83e41c06d42d81cb8-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/WangWJZ26
+  abstract: 'Singular Value Decomposition (SVD) has become an important technique
+    for reducing the computational burden of Vision Language Models (VLMs), which
+    play a central role in tasks such as image captioning and visual question answering.
+    Although multiple prior works have proposed efficient SVD variants to enable low-rank
+    operations, we find that in practice it remains difficult to achieve substantial
+    latency reduction during model execution. To address this limitation, we introduce
+    a new computational pattern and apply SVD at a finer granularity, enabling real
+    and measurable improvements in execution latency. Furthermore, recognizing that
+    weight elements differ in their relative importance, we adaptively allocate relative
+    importance to each element during SVD process to better preserve accuracy, then
+    extend this framework with quantization applied to both weights and activations,
+    resulting in a highly efficient VLM. Collectively, we introduce~\textit{Weighted
+    SVD} (WSVD), which outperforms other approaches by achieving over $1.8\times$
+    decoding speedup while preserving accuracy. We open source our code at: \href{https://github.com/SAI-Lab-NYU/WSVD}{\texttt{https://github.com/SAI-Lab-NYU/WSVD}'
+  abstract_cn: ''
+  related_code: https://github.com/SAI-Lab-NYU/WSVD
+- author: Taolin Zhang 0003, Hang Guo 0002, Wang Lu, Tao Dai 0001, Shu-Tao Xia, Jindong
+    Wang
+  title: 'SparseEval: Efficient Evaluation of Large Language Models by Sparse Optimization.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhangGLDXW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b059de4629cccb411ef92d0d4157e87e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhangGLDXW26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Ziyang Fan, Keyu Chen, Ruilong Xing, Yulin Li 0003, Li Jiang, Zhuotao Tian
+  title: 'FlashVID: Efficient Video Large Language Models via Training-free Tree-based
+    Spatiotemporal Token Merging.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/FanCXLJT26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/FanCXLJT26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Junhong Lin 0004, Xinyue Zeng, Jie Zhu, Song Wang 0013, Julian Shun, Jun
+    Wu 0019, Dawei Zhou 0003
+  title: 'Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning
+    Large Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LinZZWSWZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LinZZWSWZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Wenyuan Liu, Haoqian Meng, Yilun Luo, Peng Zhang, Xindian Ma
+  title: 'MicroMix: Efficient Mixed-Precision Quantization with Microscaling Formats
+    for Large Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiuMLZM26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b73442f01ee75616fad938e1eb1f2427-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiuMLZM26
+  abstract: Quantization significantly accelerates inference in large language models
+    (LLMs) by replacing original high-precision matrices with low-precision counterparts.
+    Recent advances in weight-activation quantization have primarily focused on mapping
+    both weights and activations to the INT4 format. Although the new FP4 Tensor Cores
+    in NVIDIA's Blackwell architecture offer up to 4x speedup over FP16, existing
+    INT4-based kernels fail to fully exploit this capability due to mismatched data
+    formats. To bridge this gap, we propose MicroMix, a co-designed mixed-precision
+    quantization algorithm and GEMM kernel based on Microscaling (MX) data formats.
+    Tailored for the Blackwell architecture, the MicroMix kernel supports arbitrary
+    combinations of MXFP4, MXFP6, and MXFP8 channels, and produces BFloat16 outputs.
+    To achieve a favorable trade-off between accuracy and efficiency for each linear
+    layer, we introduce quantization thresholds that identify activation elements
+    where lower-precision formats (MXFP4 or MXFP6) incur excessive quantization error.
+    Our algorithm selectively allocates higher-precision channels to preserve accuracy
+    while maintaining compute efficiency. On the Llama and Qwen model families, MicroMix
+    achieves near-FP16 performance across diverse downstream tasks with an average
+    precision of 5 bits. In particular, Qwen2.5-32B-Base, Coder and Math exhibit lossless
+    accuracy on zero-shot, code generation, and mathematical reasoning benchmarks.
+    In addition, on RTX 5070Ti laptop and RTX 5090 GPUs, our kernel achieves 2.29-3.38x
+    acceleration compared to TensorRT-FP16. Our code is available at https://github.com/lwy2020/MicroMix.
+  abstract_cn: ''
+  related_code: https://github.com/lwy2020/MicroMix
+- author: Mehmet Onurcan Kaya, Desmond Elliott, Dim P. Papadopoulos
+  title: Efficient Test-Time Scaling for Small Vision-Language Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KayaEP26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ec3d49763c653ad7c8d587f52220c129-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KayaEP26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Zhanqiu Hu, Jian Meng, Yash Akhauri, Mohamed S. Abdelfattah, Jae-Sun Seo,
+    Zhiru Zhang, Udit Gupta 0001
+  title: 'FlashDLM: Accelerating Diffusion Language Model Inference via Efficient
+    KV Caching and Guided Diffusion.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuMAASZG26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f930c6e1292a1160189a0734f22b465b-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuMAASZG26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Fangyu Ding, Ding Ding, Sijin Chen, Kaibo Wang, Peng Xu, Zijin Feng, Haoli
+    Bai, Kai Han 0002, Youliang Yan, Binhang Yuan, Jiacheng Sun
+  title: 'Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion
+    Processes.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/DingDCWXFBHYYS26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a886eb099223bcbdbd65bc52c852fd61-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/DingDCWXFBHYYS26
+  abstract: 'While Masked Diffusion Language Models (MDLMs) relying on token masking
+    and unmasking have shown promise in language modeling, their computational efficiency
+    and generation flexibility remain constrained by the masking paradigm. In this
+    paper, we propose Deletion-Insertion Diffusion language models (DID) that rigorously
+    formulate token deletion and insertion as discrete diffusion processes, replacing
+    the masking and unmasking processes in current MDLMs. DID improves training and
+    inference efficiency by eliminating two major sources of computational overhead
+    in MDLMs: the computations on non-informative 1) tokens inherent to the paradigm,
+    and 2) tokens introduced in variable-length settings. Furthermore, DID offers
+    greater flexibility by: 1) natively supporting variable-length sequences without
+    requiring fixed-length padding, and 2) an intrinsic self-correction mechanism
+    during generation due to insertion that dynamically adjusts token positions. To
+    train DID, we design a score-based approach that assigns scores to token insertion
+    operations and derive appropriate training objectives. The objectives involve
+    subsequence counting problems, which we efficiently solve via a parallelized dynamic
+    programming algorithm. Our experiments across fixed and variable-length settings
+    demonstrate the advantage of DID over baselines of MDLMs and existing insertion-based
+    LMs, in terms of modeling performance, sampling quality, and training/inference
+    speed, without any hyperparameter tuning.'
+  abstract_cn: ''
+  related_code: ''
+- author: Yicheng Liu, Shiduo Zhang, Zibin Dong, Baijun Ye, Tianyuan Yuan, Xiaopeng
+    Yu, Linqi Yin, Chenhao Lu, Junhao Shi, Luca Jiang-Tao Yu, Liangtao Zheng, Jingjing
+    Gong, Tao Jiang, Xipeng Qiu, Hang Zhao 0021
+  title: 'FASTer: Toward Powerful and Efficient Autoregressive Vision-Language-Action
+    Models with Learnable Action Tokenizer and Block-wise Decoding.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiuZDYYYYLSYZGJ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/9dc5accb1e4f4a9798eae145f2e4869b-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiuZDYYYYLSYZGJ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Linghao Zhu, Yiran Guan, Dingkang Liang, Jianzhong Ju, Zhenbo Luo, Bin Qin,
+    Jian Luan 0001, Yuliang Liu, Xiang Bai
+  title: 'Shuffle-R1: Efficient RL framework for Multimodal Large Language Models
+    via Data-centric Dynamic Shuffle.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhuGLJLQLLB26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c520d1cb9108a27c27227ba039229246-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhuGLJLQLLB26
+  abstract: 'Reinforcement learning (RL) has emerged as an effective post-training
+    paradigm for enhancing the reasoning capabilities of multimodal large language
+    model (MLLM). However, current RL pipelines often suffer from training inefficiencies
+    caused by two underexplored issues: Advantage Collapsing, where most advantages
+    in a batch concentrate near zero, and Rollout Silencing, where the proportion
+    of rollouts contributing non-zero gradients diminishes over time. These issues
+    lead to suboptimal gradient updates and hinder long-term learning efficiency.
+    To address these issues, we propose Shuffle-R1, a simple yet principled framework
+    that improves RL fine-tuning efficiency by dynamically restructuring trajectory
+    sampling and batch composition. It introduces (1) Pairwise Trajectory Sampling,
+    which selects high-contrast trajectories with large advantages to improve gradient
+    signal quality, and (2) Advantage-based Trajectory Shuffle, which increases exposure
+    of valuable rollouts through informed batch reshuffling. Experiments across multiple
+    reasoning benchmarks show that our framework consistently outperforms strong RL
+    baselines with minimal overhead. These results highlight the importance of data-centric
+    adaptations for more efficient RL training in MLLM.'
+  abstract_cn: ''
+  related_code: ''
 efficient%20language%20model%20venue%3AAAAI%3A:
 - author: Yu Meng 0001
   title: Towards Aligned and Efficient Large Language Models.
@@ -49261,6 +50796,126 @@ efficient%20language%20model%20venue%3ACVPR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Zichuan Lin, Yicheng Liu, Yang Yang, Lvfang Tao, Deheng Ye
+  title: 'AdaptVision: Efficient Vision-Language Models via Adaptive Visual Acquisition.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/LinLYTY26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Lin_AdaptVision_Efficient_Vision-Language_Models_via_Adaptive_Visual_Acquisition_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/LinLYTY26
+  abstract: 'Vision-Language Models (VLMs) have achieved remarkable success in visual
+    question answering tasks, but their reliance on large numbers of visual tokens
+    introduces significant computational overhead. While existing efficient VLM approaches
+    reduce visual tokens through fixed-ratio compression, they operate passively and
+    lack the ability to adapt to varying task requirements. This motivates a fundamental
+    question: Can VLMs autonomously determine the minimum number of visual tokens
+    required for each sample? Inspired by human active vision mechanisms, we introduce
+    AdaptVision, an efficient VLM paradigm that enables adaptive visual token acquisition
+    through a coarse-to-fine approach. Our model initially processes compressed visual
+    tokens from low-resolution images and selectively acquires additional visual information
+    by invoking a bounding box tool to crop key regions when necessary. We train AdaptVision
+    using a reinforcement learning framework that carefully balances accuracy and
+    efficiency. Central to our approach is Decoupled Turn Policy Optimization (DTPO),
+    which decouples the learning objective into two components: (1) tool learning,
+    which optimizes correct tool utilization, and (2) accuracy improvement, which
+    refines the generated responses to improve answer correctness. Based on this formulation,
+    we further decouple advantage estimation by computing separate advantages for
+    tokens associated with each objective. This formulation enables more effective
+    optimization for AdaptVision compared to vanilla GRPO. Comprehensive experiments
+    across multiple VQA benchmarks demonstrate that AdaptVision achieves superior
+    performance while consuming substantially fewer visual tokens than state-of-the-art
+    efficient VLM methods.'
+  abstract_cn: ''
+  related_code: ''
+- author: Ishaan Rawal, Shubh Gupta, Yihan Hu 0008, Wei Zhan
+  title: 'NoRD: A Data-Efficient Vision-Language-Action Model that Drives without
+    Reasoning.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/RawalGHZ26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Rawal_NoRD_A_Data-Efficient_Vision-Language-Action_Model_that_Drives_without_Reasoning_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/RawalGHZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Guohao Sun, Yufei Wang, Sizhuo Ma, Yuege Xie, Yuting Cheng, Zhiqiang Tao,
+    Jian Wang 0100
+  title: 'IF-Prune: Information-Flow Guided Token Pruning for Efficient Vision-Language
+    Models.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/SunWMXCTW26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Sun_IF-Prune_Information-Flow_Guided_Token_Pruning_for_Efficient_Vision-Language_Models_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/SunWMXCTW26
+  abstract: 'In this paper, we introduce PruneVid, a visual token pruning method designed
+    to enhance the efficiency of multi-modal video understanding. Large Language Models
+    (LLMs) have shown promising performance in video tasks due to their extended capabilities
+    in comprehending visual modalities. However, the substantial redundancy in video
+    data presents significant computational challenges for LLMs. To address this issue,
+    we introduce a training-free method that 1) minimizes video redundancy by merging
+    spatial-temporal tokens, and 2) leverages LLMs'' reasoning capabilities to selectively
+    prune visual features relevant to question tokens, enhancing model efficiency.
+    We validate our method across multiple video benchmarks, which demonstrate that
+    PruneVid can prune over 80% of tokens while maintaining competitive performance
+    combined with different model networks. This highlights its superior effectiveness
+    and efficiency compared to existing pruning methods. Code: https://github.com/Visual-AI/PruneVid.'
+  abstract_cn: ''
+  related_code: https://github.com/Visual-AI/PruneVid
+- author: Fatih Ilhan, Gaowen Liu, Ramana Rao Kompella, Selim Furkan Tekin, Tiansheng
+    Huang, Zachary Yahn, Yichang Xu, Ling Liu 0001
+  title: Attention-aware Inference Optimizations for Large Vision-Language Models
+    with Memory-efficient Decoding.
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/IlhanLKTHYXL26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Ilhan_Attention-aware_Inference_Optimizations_for_Large_Vision-Language_Models_with_Memory-efficient_Decoding_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/IlhanLKTHYXL26
+  abstract: 'Large Vision-Language Models (VLMs) have achieved remarkable success
+    in multi-modal reasoning, but their inference time efficiency remains a significant
+    challenge due to the memory overhead during decoding, especially when the query
+    and answer of VLMs consist of long sequences of visual and text tokens. This paper
+    presents AttentionPack, an adaptive and attention-aware optimization framework
+    tailored for large vision-language models with improving memory-efficiency during
+    decoding, focusing on addressing the challenges due to the increased high number
+    of visual inputs and interactions, particularly in long-context tasks with multiple
+    high-resolution images or videos. AttentionPack is novel in two aspects: (i) We
+    introduce a multi-head attention compaction method for economically storing key
+    and value matrices by exploiting the implicit low-rank structure, and (ii) we
+    develop a token-specific attention-aware decompression mechanism to reduce latency
+    overhead. Experimental results on multiple benchmarks demonstrate that AttentionPack
+    improves memory efficiency by up to 8x, enabling higher batch sizes and faster
+    batch inference while preserving the model output quality or longer context lengths
+    for superior retrieval performance. We also report the effectiveness of AttentionPack
+    combined with eviction, quantization and kernel fusion, showing further efficiency
+    gains for resource-limited environments.'
+  abstract_cn: ''
+  related_code: ''
+- author: Jinlong Li 0003, Liyuan Jiang, Haonan Zhang 0003, Nicu Sebe
+  title: Token Reduction via Local and Global Contexts Optimization for Efficient
+    Video Large Language Models.
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/LiJZS26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Li_Token_Reduction_via_Local_and_Global_Contexts_Optimization_for_Efficient_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/LiJZS26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 efficient%20language%20model%20venue%3AICCV%3A:
 - author: Peng Chen, Pi Bu, Yingyao Wang, Xinyi Wang, Ziming Wang, Jie Guo, Yingxiu
     Zhao, Qi Zhu, Jun Song, Siran Yang, Jiamang Wang, Bo Zheng
@@ -49702,7 +51357,24 @@ efficient%20language%20model%20venue%3AECCV%3A:
   doi: 10.1007/978-3-032-37044-0_17
   ee: https://doi.org/10.1007/978-3-032-37044-0_17
   url: https://dblp.org/rec/conf/eccv/ZhanLLLWHZ26
-  abstract: ''
+  abstract: 'Visual grounding is an essential capability of Visual Language Models
+    (VLMs) to understand the real physical world. Previous state-of-the-art grounding
+    visual language models usually have large model sizes, making them heavy for deployment
+    and slow for inference. However, we notice that the sizes of visual encoders are
+    nearly the same for small and large VLMs and the major difference is the sizes
+    of the language models. Small VLMs fall behind larger VLMs in grounding because
+    of the difference in language understanding capability rather than visual information
+    handling. To mitigate the gap, we introduce''Efficient visual Grounding language
+    Models''(EGM): generate many mid-quality tokens (from small models) to match the
+    performance of large VLMs with few high-quality but expensive tokens. This method
+    is deployment-friendly, and yields better end-to-end latency: On the RefCOCO benchmark,
+    our EGM-Qwen3-VL-8B demonstrates 91.4 IoU with an average of 737ms (5.9x faster)
+    latency while Qwen3-VL-235B demands 4,320ms to reach 90.5 IoU. To validate our
+    approach''s generality, we further set up a new amodal grounding setting that
+    requires the model to predict both the visible and occluded parts of the objects.
+    Experiments show our method consistently improves both vanilla and amodal grounding
+    capabilities of small models to match or outperform larger models, thereby improving
+    efficiency for visual grounding.'
   abstract_cn: ''
   related_code: ''
 - author: Changsong Wen, Zelin Peng, Yu Huang, Xiaokang Yang 0001, Wei Shen 0002
@@ -51671,6 +53343,151 @@ model%20compression%20venue%3AICLR%3A:
     moderate-high compression. The gap narrows and occasionally reverses at specific
     training setups. Our results position folding as a geometry-aware, calibration-free
     alternative to pruning that is often superior in practice and principled in theory.'
+  abstract_cn: ''
+  related_code: ''
+- author: Xinhao Li 0004, Yi Wang 0074, Jiashuo Yu, Xiangyu Zeng 0004, Yuhan Zhu,
+    Haian Huang, Jianfei Gao 0003, Kunchang Li 0002, Yinan He, Chenting Wang, Yu Qiao
+    0001, Yali Wang 0001, Limin Wang 0002
+  title: 'VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiWYZZHGLHWQWW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b14d7175755b180dc2163e15e3110cb6-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiWYZZHGLHWQWW26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Chunyuan Deng, Sanket Lokegaonkar, Colin Lockard, Besnik Fetahu, Nasser
+    Zalmout, Xian Li
+  title: 'ByteFlow: Language Modeling through Adaptive Byte Compression without a
+    Tokenizer.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/DengLLFZL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/eaf5d2cdb582c058a078d4fdf52a20f9-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/DengLLFZL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Changhai Zhou, Qian Qiao, Yuhua Zhou, Yuxin Wu, Shichao Weng, Weizhong Zhang,
+    Cheng Jin
+  title: Large Language Model Compression with Global Rank and Sparsity Optimization.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhouQZWWZJ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bb1e9f32181a8d6a834670d5b3e1c48d-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhouQZWWZJ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Lei Lei, Jie Gu, Xiaokang Ma, Chu Tang, Jingmin Chen, Tong Xu 0001
+  title: Task-Related Token Compression in Multimodal Large Language Models from an
+    Explainability Perspective.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LeiGMTCX26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b74c141c9f7bbac5f250f73b0c84a478-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LeiGMTCX26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Rui Song, Yan Wang 0105, Tongda Xu, Zhening Liu 0001, Zehong Lin, Jun Zhang
+    0004
+  title: Low-Latency Neural LiDAR Compression with 2D Context Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/SongWXLLZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d6f7e8076b5da40e2c55582b3707419e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/SongWXLLZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Xuyang Liu 0002, Xiyan Gui, Yuchao Zhang, Linfeng Zhang 0001
+  title: 'Mixing Importance with Diversity: Joint Optimization for KV Cache Compression
+    in Large Vision-Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiuGZZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca97c1a8c52889c49e16497912244c3b-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiuGZZ26
+  abstract: Recent large vision-language models (LVLMs) demonstrate remarkable capabilities
+    in processing extended multi-modal sequences, yet the resulting key-value (KV)
+    cache expansion creates a critical memory bottleneck that fundamentally limits
+    deployment scalability. While existing KV cache compression methods focus on retaining
+    high-importance KV pairs to minimize storage, they often overlook the modality-specific
+    semantic redundancy patterns that emerge distinctively in multi-modal KV caches.
+    In this work, we first analyze how, beyond simple importance, the KV cache in
+    LVLMs exhibits varying levels of redundancy across attention heads. We show that
+    relying solely on importance can only cover a subset of the full KV cache information
+    distribution, leading to potential loss of semantic coverage. To address this,
+    we propose MixKV, a novel method that mixes importance with diversity for optimized
+    KV cache compression in LVLMs. MixKV adapts to head-wise semantic redundancy,
+    selectively balancing diversity and importance when compressing KV pairs. Extensive
+    experiments demonstrate that MixKV consistently enhances existing methods across
+    multiple LVLMs. Under extreme compression (budget=64), MixKV improves baseline
+    methods by an average of 5.1% across five multi-modal understanding benchmarks
+    and achieves remarkable gains of 8.0% and 9.0% for SnapKV and AdaKV on GUI grounding
+    tasks, all while maintaining comparable inference efficiency. Furthermore, MixKV
+    extends seamlessly to LLMs with comparable performance gains. Our code is available
+    at https://github.com/xuyang-liu16/MixKV.
+  abstract_cn: ''
+  related_code: https://github.com/xuyang-liu16/MixKV
+- author: Makram Chahine, Philipp Nazari, Daniela Rus, T. Konstantin Rusch
+  title: The Curious Case of In-Training Compression of State Space Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ChahineNRR26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b57ec011a4a1c0c97fdc7ccebb672db4-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ChahineNRR26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Akshat Ramachandran, Marina Neseem, Charbel Sakr, Rangharajan Venkatesan,
+    Brucek Khailany, Tushar Krishna
+  title: 'ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/RamachandranNSV26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2b502c3629beadda06311386d2c6f73-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/RamachandranNSV26
+  abstract: The long-output context generation of large reasoning models enables extended
+    chain of thought (CoT) but also drives rapid growth of the key-value (KV) cache,
+    quickly overwhelming GPU memory. To address this challenge, we propose ThinKV,
+    a thought-adaptive KV cache compression framework. ThinKV is based on the observation
+    that attention sparsity reveals distinct thought types with varying importance
+    within the CoT. It applies a hybrid quantization-eviction strategy, assigning
+    token precision by thought importance and progressively evicting tokens from less
+    critical thoughts as reasoning trajectories evolve. Furthermore, to implement
+    ThinKV, we design a kernel that extends PagedAttention to enable efficient reuse
+    of evicted tokens' memory slots, eliminating compaction overheads. Extensive experiments
+    on DeepSeek-R1-Distill, GPT-OSS, and NVIDIA AceReason across mathematics and coding
+    benchmarks show that ThinKV achieves near-lossless accuracy with less than 5%
+    of the original KV cache, while improving performance with up to 5.8x higher inference
+    throughput over state-of-the-art baselines.
   abstract_cn: ''
   related_code: ''
 model%20compression%20venue%3AAAAI%3A:
@@ -54521,6 +56338,85 @@ model%20compression%20venue%3ACVPR%3A:
     the merits of OmniZip: it achieves a 3.42X inference speedup and a 1.4X memory
     reduction over other top-performing counterparts, while maintaining the performance
     of OmniLLMs without training.'
+  abstract_cn: ''
+  related_code: ''
+- author: Shiyu Qin, Xinjie Zhang, Zhening Liu, Jinpeng Wang 0002, Bin Chen 0011,
+    Jiawei Li 0006, Yifan Ren, Shu-Tao Xia, Jun Zhang 0031
+  title: 'MambaSIC: Mamba-based Stereo Image Compression with Bi-directional Multi-reference
+    Entropy Model.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/QinZLWCLRXZ26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/QinZLWCLRXZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Jiafei Song, Fengwei Zhou, Jin Qu, Wenjin Jason Li, Tong Wu, Gengjian Xue,
+    Zhikang Zhao, Daomin Wei, Yichao Lu, Bailin Na
+  title: 'EvoComp: Learning Visual Token Compression for Multimodal Large Language
+    Models via Semantic-Guided Evolutionary Labeling.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/SongZQLWXZWLN26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Song_EvoComp_Learning_Visual_Token_Compression_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/SongZQLWXZWLN26
+  abstract: Recent Multimodal Large Language Models (MLLMs) have demonstrated strong
+    performance on vision-language understanding tasks, yet their inference efficiency
+    is often hampered by the large number of visual tokens, particularly in high-resolution
+    or multi-image scenarios. To address this issue, we propose EvoComp, a visual
+    token compression framework that significantly reduces token count while preserving
+    task accuracy. EvoComp introduces a lightweight encoder-only transformer-based
+    compressor that selects the most informative and non-redundant visual tokens by
+    jointly considering visual and textual contexts. A core challenge lies in providing
+    effective supervision for training the compressor. To this end, we design an evolutionary
+    labeling strategy that searches for token subsets minimizing the MLLM's output
+    loss, while enforcing semantic diversity through vocabulary-based token grouping.
+    We further train the compressor using a tailored loss function combining the GHM
+    loss to mitigate class and difficulty imbalance, and a cosine similarity regularization
+    to encourage semantic separation between retained and discarded tokens. Extensive
+    experiments across multiple vision-language benchmarks show that EvoComp outperforms
+    existing methods based on attention or similarity heuristics. Notably, it retains
+    99.3% of the original accuracy under 3x token compression and delivers up to 1.6x
+    speedup on mobile devices.
+  abstract_cn: ''
+  related_code: ''
+- author: Kyle Sargent, Ruiqi Gao, Philipp Henzler, Charles Herrmann, Aleksander Holynski,
+    Li Fei-Fei 0001, Jiajun Wu 0001, Jason Y. Zhang 0004
+  title: 'VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image
+    Compression.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/SargentGHHHFWZ26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Sargent_VLIC_Vision-Language_Models_As_Perceptual_Judges_for_Human-Aligned_Image_Compression_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/SargentGHHHFWZ26
+  abstract: Evaluations of image compression performance which include human preferences
+    have generally found that naive distortion functions such as MSE are insufficiently
+    aligned to human perception. In order to align compression models to human perception,
+    prior work has employed differentiable perceptual losses consisting of neural
+    networks calibrated on large-scale datasets of human psycho-visual judgments.
+    We show that, surprisingly, state-of-the-art vision-language models (VLMs) can
+    replicate binary human two-alternative forced choice (2AFC) judgments zero-shot
+    when asked to reason about the differences between pairs of images. Motivated
+    to exploit the powerful zero-shot visual reasoning capabilities of VLMs, we propose
+    Vision-Language Models for Image Compression (VLIC), a diffusion-based image compression
+    system designed to be post-trained with binary VLM judgments. VLIC leverages existing
+    techniques for diffusion model post-training with preferences, rather than distilling
+    the VLM judgments into a separate perceptual loss network. We show that calibrating
+    this system on VLM judgments produces competitive or state-of-the-art performance
+    on human-aligned visual compression depending on the dataset, according to perceptual
+    metrics and large-scale user studies. We additionally conduct an extensive analysis
+    of the VLM-based reward design and training procedure and share important insights.
+    More visuals are available at https://kylesargent.github.io/vlic
   abstract_cn: ''
   related_code: ''
 model%20compression%20venue%3AICCV%3A:
@@ -58070,6 +59966,282 @@ quantization%20venue%3AICLR%3A:
     https://github.com/lhxcs/DVD-Quant.'
   abstract_cn: ''
   related_code: https://github.com/lhxcs/DVD-Quant
+- author: Xin Ding, Xin Li 0082, Haotong Qin, Zhibo Chen 0001
+  title: 'Q&amp;C: When Quantization Meets Cache in Efficient Generation.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/DingLQC26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/999fcab97007ebef0cda9949550b4a9e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/DingLQC26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Wei Huang 0042, Yi Ge, Shuai Yang 0001, Yicheng Xiao, Huizi Mao, Yujun Lin
+    0001, Hanrong Ye, Sifei Liu, Ka Chun Cheung, Hongxu Yin, Yao Lu 0006, Xiaojuan
+    Qi 0001, Song Han 0003, Yukang Chen
+  title: 'QeRL: Beyond Efficiency - Quantization-enhanced Reinforcement Learning for
+    LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuangGYXMLYLCYL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a15a2ece7f0663d1ba7db91103ac61c9-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuangGYXMLYLCYL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Chenyue Yu, Lingao Xiao, Jinhong Deng, Ivor W. Tsang, Yang He 0002
+  title: 'Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level
+    Compression.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/YuXDTH26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f4901fd0bd9a42f840eabfddf4e7f4f9-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/YuXDTH26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Jiale Chen 0004, Yalda Shabanzadeh, Elvir Crncevic, Torsten Hoefler, Dan
+    Alistarh
+  title: 'The Geometry of LLM Quantization: GPTQ as Babai''s Nearest Plane Algorithm.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ChenSCHA26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c76edb907c2ee3412219ee69dc2ea647-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ChenSCHA26
+  abstract: 'Quantizing the weights of large language models (LLMs) from 16-bit to
+    lower bitwidth is the de facto approach to deploy massive transformers onto more
+    affordable accelerators. While GPTQ emerged as one of the standard methods for
+    one-shot post-training quantization at LLM scale, its inner workings are described
+    as a sequence of algebraic updates that obscure geometric meaning or worst-case
+    guarantees. In this work, we show that, when executed back-to-front (from the
+    last to first dimension) for a linear layer, GPTQ is mathematically identical
+    to Babai''s nearest plane algorithm for the classical closest vector problem (CVP)
+    on a lattice defined by the Hessian matrix of the layer''s inputs. This equivalence
+    is based on a sophisticated mathematical argument, and has two analytical consequences:
+    first, the GPTQ error propagation step gains an intuitive geometric interpretation;
+    second, GPTQ inherits the error upper bound of Babai''s algorithm under the assumption
+    that no weights are clipped. Leveraging this bound, we design post-training quantization
+    methods that avoid clipping, and outperform the original GPTQ. In addition, we
+    provide efficient GPU inference kernels for the resulting representation. Taken
+    together, these results place GPTQ on a firm theoretical footing and open the
+    door to importing decades of progress in lattice algorithms towards the design
+    of future quantization algorithms for billion-parameter models. Source code is
+    available at https://github.com/IST-DASLab/GPTQ-Babai.'
+  abstract_cn: ''
+  related_code: https://github.com/IST-DASLab/GPTQ-Babai
+- author: Tengxuan Liu, Shiyao Li, Jiayi Yang, Tianchen Zhao, Feng Zhou, Xiaohui Song,
+    Guohao Dai 0001, Shengen Yan, Huazhong Yang, Yu Wang 0002
+  title: 'PM-KVQ: Progressive Mixed-precision KV Cache Quantization for Long-CoT LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiuLYZZSDYYW26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/afb8caec018d3c8f6ef8b81fa52386fe-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiuLYZZSDYYW26
+  abstract: 'Recently, significant progress has been made in developing reasoning-capable
+    Large Language Models (LLMs) through long Chain-of-Thought (CoT) techniques. However,
+    this long-CoT reasoning process imposes substantial memory overhead due to the
+    large Key-Value (KV) Cache memory overhead. Post-training KV Cache quantization
+    has emerged as a promising compression technique and has been extensively studied
+    in short-context scenarios. However, directly applying existing methods to long-CoT
+    LLMs causes significant performance degradation due to the following two reasons:
+    (1) Large cumulative error: Existing methods fail to adequately leverage available
+    memory, and they directly quantize the KV Cache during each decoding step, leading
+    to large cumulative quantization error. (2) Short-context calibration: Due to
+    Rotary Positional Embedding (RoPE), the use of short-context data during calibration
+    fails to account for the distribution of less frequent channels in the Key Cache,
+    resulting in performance loss. We propose Progressive Mixed-Precision KV Cache
+    Quantization (PM-KVQ) for long-CoT LLMs to address the above issues in two folds:
+    (1) To reduce cumulative error, we design a progressive quantization strategy
+    to gradually lower the bit-width of KV Cache in each block. Then, we propose block-wise
+    memory allocation to assign a higher bit-width to more sensitive transformer blocks.
+    (2) To increase the calibration length without additional overhead, we propose
+    a new calibration strategy with positional interpolation that leverages short
+    calibration data with positional interpolation to approximate the data distribution
+    of long-context data. Extensive experiments on 7B-70B long-CoT LLMs show that
+    PM-KVQ improves reasoning benchmark performance by up to 8% over SOTA baselines
+    under the same memory budget and achieves 2.73-5.18x throughput over the original
+    16-bit LLMs.'
+  abstract_cn: ''
+  related_code: ''
+- author: Hang Guo 0002, Luca Benini, Yawei Li 0001
+  title: Optimal Brain Restoration for Joint Quantization and Sparsification of LLMs.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GuoBL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e45d826ee52dce029198b6968a10423e-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GuoBL26
+  abstract: 'Recent advances in Large Language Model (LLM) compression, such as quantization
+    and pruning, have achieved notable success. However, as these techniques gradually
+    approach their respective limits, relying on a single method for further compression
+    has become increasingly challenging. In this work, we explore an alternative solution
+    by combining quantization and sparsity. This joint approach, though promising,
+    introduces new difficulties due to the inherently conflicting requirements on
+    weight distributions: quantization favors compact ranges, while pruning benefits
+    from high variance. To attack this problem, we propose Optimal Brain Restoration
+    (OBR), a general and training-free framework that aligns pruning and quantization
+    by error compensation between both. OBR minimizes performance degradation on downstream
+    tasks by building on a second-order Hessian objective, which is then reformulated
+    into a tractable problem through surrogate approximation and ultimately reaches
+    a closed-form solution via group error compensation. Experiments show that OBR
+    enables aggressive W4A4KV4 quantization with 50% sparsity on existing LLMs, and
+    delivers up to 4.72x speedup and 6.4x memory reduction compared to the FP16-dense
+    baseline.'
+  abstract_cn: ''
+  related_code: ''
+- author: Gunho Park, Jeongin Bae, Beomseok Kwon, Byeongwook Kim, Se Jung Kwon, Dongsoo
+    Lee
+  title: 'AnyBCQ: Hardware Efficient Flexible Binary-Coded Quantization for Multi-Precision
+    LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ParkBKKKL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca9eaef07eca2a50fc626cb929617b1c-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ParkBKKKL26
+  abstract: The deployment of large language models (LLMs) is increasingly constrained
+    by memory and latency bottlenecks, motivating the need for quantization techniques
+    that flexibly balance accuracy and efficiency. Recent work has introduced multi-precision
+    models, which enable inference at multiple precisions within a single model depending
+    on runtime constraints. To support such flexibility, quantized weights are often
+    stored as bit-planes, where hardware efficiency improves when the compute operates
+    directly at the bit-plane level and activates only the precision required by each
+    request. In this work, we present AnyBCQ, a hardware-friendly multi-precision
+    extension of Binary-Coded Quantization (BCQ) that supports direct bit-plane operations.
+    By representing weights as binary bit-planes with corresponding scale factors,
+    AnyBCQ enables bit-plane-level computation and maps naturally to accelerator-friendly,
+    bit-parallel arithmetic. Our progressive precision expansion mechanism incrementally
+    refines scaling factors while reusing previously assigned binary codes, yielding
+    monotonic improvements in accuracy as additional bits are enabled. We further
+    co-design a specialized kernel that exploits the BCQ structure to support dynamic
+    per-request precision selection with negligible overhead. Experiments on recent
+    LLMs demonstrate that AnyBCQ significantly narrows the accuracy drop in the low-bit
+    regime (e.g. 2-bit), remains competitive at higher precision, and achieves throughput
+    gains of up to 3.0x over half precision and 1.2x over state-of-the-art multi-precision
+    methods. By aligning algorithmic flexibility with hardware efficiency, AnyBCQ
+    provides a practical foundation for multi-precision LLM deployment across diverse
+    service-level objectives.
+  abstract_cn: ''
+  related_code: ''
+- author: Minsu Kim, Dongyeun Lee, Jaemyung Yu, Jiwan Hur, Giseop Kim, Junmo Kim 0002
+  title: Inlier-Centric Post-Training Quantization for Object Detection Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KimLYHKK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e538b85e58030aabb69945990b7f4139-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KimLYHKK26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Weilun Feng, Chuanguang Yang, Haotong Qin, Mingqiang Wu, Yuqi Li, Xiangqi
+    Li, Zhulin An, Libo Huang 0001, Yulun Zhang 0001, Michele Magno, Yongjun Xu 0001
+  title: 'QuantSparse: Comprehensively Compressing Video Diffusion Transformer with
+    Model Quantization and Attention Sparsification.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/FengYQWLLAHZMX26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/94359ca6e248af69b8b6854668ae9782-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/FengYQWLLAHZMX26
+  abstract: Diffusion transformers exhibit remarkable video generation capability,
+    yet their prohibitive computational and memory costs hinder practical deployment.
+    Model quantization and attention sparsification are two promising directions for
+    compression, but each alone suffers severe performance degradation under aggressive
+    compression. Combining them promises compounded efficiency gains, but naive integration
+    is ineffective. The sparsity-induced information loss exacerbates quantization
+    noise, leading to amplified attention shifts. To address this, we propose \textbf{QuantSparse},
+    a unified framework that integrates model quantization with attention sparsification.
+    Specifically, we introduce \textit{Multi-Scale Salient Attention Distillation},
+    which leverages both global structural guidance and local salient supervision
+    to mitigate quantization-induced bias. In addition, we develop \textit{Second-Order
+    Sparse Attention Reparameterization}, which exploits the temporal stability of
+    second-order residuals to efficiently recover information lost under sparsity.
+    Experiments on HunyuanVideo-13B demonstrate that QuantSparse achieves 20.88 PSNR,
+    substantially outperforming the state-of-the-art quantization baseline Q-VDiT
+    (16.85 PSNR), while simultaneously delivering a \textbf{3.68$\times$} reduction
+    in storage and \textbf{1.88$\times$} acceleration in end-to-end inference. Our
+    code will be released in https://github.com/wlfeng0509/QuantSparse.
+  abstract_cn: ''
+  related_code: https://github.com/wlfeng0509/QuantSparse
+- author: Yuhao Xu, Yantai Yang, Zhenyang Fan, Yufan Liu 0001, Yuming Li, Bing Li
+    0001, Zhipeng Zhang
+  title: 'QVLA: Not All Channels Are Equal in Vision-Language-Action Model''s Quantization.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/XuYFLLLZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa064215307efaad75bebc7a2e3194a4-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/XuYFLLLZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Anh Hoang, Van Cuong Pham, Trung Le 0001, Jianfei Cai 0001, Thanh-Toan Do
+  title: Gradient-Aligned Calibration for Post-Training Quantization of Diffusion
+    Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HoangPLCD26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/dd3065a00d9b93e3d4d17faa907100bb-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HoangPLCD26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Hyunwoo Kim, Byoungchan Ko, Minseok Kang, Minwoo Kim, Dongjin Lee, Jaehoon
+    Lee, Sungroh Yoon, Dahuin Jung
+  title: 'SSDi8: Accurate and Efficient 8-bit Quantization for State Space Duality.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KimKKKLLYJ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/9d3852f2b1fc883fc41011cb0257f0d0-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KimKKKLLYJ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Yubo Gao, Renbo Tu, Gennady Pekhimenko, Nandita Vijaykumar
+  title: 'DPQuant: Efficient and Private Model Training via Dynamic Quantization Scheduling.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GaoTPV26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/fe74409636510531ef184369f029d99f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GaoTPV26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 quantization%20venue%3AAAAI%3A:
 - author: Minjun Kim 0010, Jaeri Lee, Jongjin Kim 0001, Jeongin Yun, Yongmo Kwon,
     U Kang
@@ -60082,7 +62254,24 @@ quantization%20venue%3AACL%3A:
   doi: 10.18653/v1/2026.findings-acl.373
   ee: https://doi.org/10.18653/v1/2026.findings-acl.373
   url: https://dblp.org/rec/conf/acl/ZhaoDHDJH26
-  abstract: ''
+  abstract: Large Language Models (LLMs) promise impressive capabilities, yet their
+    multi-billion-parameter scale makes on-device or low-resource deployment prohibitive.
+    Mixed-precision quantization offers a compelling solution, but existing methods
+    struggle when the average precision drops below four bits, as they rely on isolated,
+    layer-specific metrics that overlook critical inter-layer interactions affecting
+    overall performance. To address these limitations, we first frame the mixed-precision
+    quantization problem as a cooperative game among layers and introduce Shapley-based
+    Progressive Quantization Estimation (SPQE) to efficiently obtain accurate Shapley
+    estimates of layer sensitivities and inter-layer interactions. Leveraging the
+    SPQE estimates, we propose Cooperative Game Inspired Mixed-Precision Quantization
+    (CoopQ) which translates these Shapley estimates into a binary quadratic optimization
+    formulation, assigning either 2 or 4-bit precision to layers under strict memory
+    constraints. Comprehensive experiments conducted on Llama-3, Gemma-2, and Qwen-3
+    models across three independent PTQ backends (Quanto, HQQ, GPTQ) demonstrate CoopQ's
+    scalability and consistently superior performance compared to methods relying
+    solely on isolated metrics. Across average precisions spanning 4 bit down to 2
+    bit, CoopQ cuts Perplexity by 20 - 80 % relative to the best baseline, with the
+    margin growing as the bit-width tightens.
   abstract_cn: ''
   related_code: ''
 - author: Yijia Zhang, Sicheng Zhang, Shijie Cao, Dayou Du, Jianyu Wei, Ting Cao 0003,
@@ -62705,6 +64894,65 @@ quantization%20venue%3ACVPR%3A:
     under strict compute, memory, and power constraints.'
   abstract_cn: ''
   related_code: ''
+- author: Lulu Hu, Wenhu Xiao, Xin Chen, Xinhua Xu, Bowen Xu, Kun Li, Yongliang Tao
+  title: 'MASQuant: Modality-Aware Smoothing Quantization for Multimodal Large Language
+    Models.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/HuXCXXLT26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MASQuant_Modality-Aware_Smoothing_Quantization_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/HuXCXXLT26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Guang Liang, Jie Shao 0001, Ningyuan Tang, Xinyao Liu, Jianxin Wu 0001
+  title: 'TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization
+    For Dummies.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/LiangSTLW26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Liang_TWEO_Transformers_Without_Extreme_Outliers_Enables_FP8_Training_And_Quantization_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/LiangSTLW26
+  abstract: Native FP8 support in modern hardware is essential for training large
+    Transformers, but is severely hindered by extreme activation outliers. Existing
+    solutions either rely on complex mixed-precision engineering or invasive architectural
+    modifications. This paper fundamentally challenges the conventional wisdom that
+    outliers are data-driven. We demonstrate that extreme outliers are a data-independent,
+    mechanically-produced artifact of training, originating from specific structural
+    properties of the weight matrices (i.e., colinearity). Based on this insight,
+    we propose TWEO (Transformers Without Extreme Outliers), a novel, non-invasive
+    loss function. TWEO effectively prevents extreme outliers via a very simple loss
+    term, which reduces outliers from 10000+ to less than 20. TWEO then enables full-model
+    FP8 pre-training with neither engineering tricks nor architectural changes for
+    both LLM and ViT. When standard FP8 training catastrophically collapses, TWEO
+    achieves performance comparable to the BF16 baseline while delivering a 36% increase
+    in training throughput. Also, TWEO enables a new quantization paradigm. Hardware-friendly
+    W8A8 per-tensor static quantization of LLMs, previously considered completely
+    unusable due to outliers, achieves SOTA performance for the first time on TWEO-trained
+    models.
+  abstract_cn: ''
+  related_code: ''
+- author: Ziwei Xiang, Fanhu Zeng, Hongjian Fang, Rui-Qi Wang, Renxing Chen, Yanan
+    Zhu, Yi Chen 0027, Peipei Yang, Xu-Yao Zhang
+  title: Fine-Grained Post-Training Quantization for Large Vision Language Models
+    with Quantization-Aware Integrated Gradients.
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/XiangZFWCZCYZ26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Fine-Grained_Post-Training_Quantization_for_Large_Vision_Language_Models_with_Quantization-Aware_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/XiangZFWCZCYZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 quantization%20venue%3AICCV%3A:
 - author: Jie Shao 0001, Hanxiao Zhang, Hao Yu 0027, Jianxin Wu 0001
   title: Memory-Efficient Generative Models via Product Quantization.
@@ -64729,6 +66977,37 @@ quantization%20streamid%3Ajournals%2Fpami%3A:
     existing baseline methods.
   abstract_cn: ''
   related_code: ''
+- author: Mengzhao Chen, Yi Liu 0081, Jiahao Wang 0005, Yi Bin, Wenqi Shao, Ping Luo
+    0002
+  title: 'PrefixQuant: Eliminating Outliers by Prefixed Tokens for Large Language
+    Models Quantization.'
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/pami/ChenLWBSL26
+  doi: 10.1109/TPAMI.2026.3711802
+  ee: https://doi.org/10.1109/TPAMI.2026.3711802
+  url: https://dblp.org/rec/journals/pami/ChenLWBSL26
+  abstract: Existing weight-activation quantization methods for Large Language Models
+    (LLMs) primarily address channel-wise outliers but often neglect token-wise outliers,
+    which limits the accuracy of quantized models. In this work, we propose PrefixQuant,
+    a novel quantization method that achieves state-of-the-art performance across
+    various precision levels (W4A4KV4 and W4A8KV4) and granularities (dynamic and
+    static quantization) by effectively isolating token-wise outliers. First, PrefixQuant
+    eliminates token-wise outliers by prefixing outlier tokens in the KV cache, a
+    process that is training-free and highly efficient (e.g., 1 minutes for Llama-3-70B).
+    Second, PrefixQuant introduces new trainable parameters for block-wise training
+    to compensate for quantization error. Our experiments show that PrefixQuant significantly
+    outperforms existing dynamic quantization methods, even under coarser static quantization
+    settings. For instance, PrefixQuant achieves an average accuracy improvement of
+    $+3.08$+3.08 and $+2.85$+2.85 points over SpinQuant (dynamic quantization) on
+    five zero-shot reasoning tasks under dynamic and static quantization settings,
+    respectively, on W4A4KV4 Llama-3-8B. Additionally, we demonstrate up to $2.74\times$2.74×
+    prefilling speedup and $2.16\times$2.16× decoding speedup for LLMs using W4A4
+    PrefixQuant.
+  abstract_cn: ''
+  related_code: ''
 quantization%20streamid%3Ajournals%2Ftois%3A:
 - author: Chengmei Peng, Yang Xu 0025, Lei Zhu 0002, Fengling Li 0001, Huaxiang Zhang
     0001, Zhigang Ma
@@ -65963,6 +68242,171 @@ speculative%20decod%20venue%3AICLR%3A:
   ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/1b96f01343ff10150e6719eb163e1536-Abstract-Conference.html
   url: https://dblp.org/rec/conf/iclr/KumarDM26
   abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Shengyin Sun, Yiming Li, Xing Li 0023, Yingzhao Lian, Weizhe Lin, Huiling
+    Zhen, Zhiyuan Yang 0003, Xianzhi Yu, Chen Chen 0077, Mingxuan Yuan, Chen Ma 0001
+  title: 'Scaling Up, Speeding Up: A Benchmark of Speculative Decoding for Efficient
+    LLM Test-Time Scaling.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/SunLLLLZYYCYM26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a8808b75b299d64a23255bc8d30fb786-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/SunLLLLZYYCYM26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Gabe Guo, Stefano Ermon
+  title: Self-Speculative Decoding Accelerates Lossless Inference in Any-Order and
+    Any-Subset Autoregressive Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GuoE26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d29b8d53678015079e1d245c023e49d2-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GuoE26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Jinze Li 0001, Yixing Xu, Guanchen Li, Shuo Yang 0011, Jinfeng Xu 0003,
+    Xuanwu Yin, Dong Li 0025, Edith C. H. Ngai, Emad Barsoum
+  title: 'Training-Free Loosely Speculative Decoding: Accepting Semantically Correct
+    Drafts Beyond Exact Match.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiXLYXYLNB26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/acb94e709f02895fd98b5867f0b184f3-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiXLYXYLNB26
+  abstract: 'Large language models (LLMs) achieve strong performance across diverse
+    tasks but suffer from high inference latency due to their autoregressive generation.
+    Speculative Decoding (SPD) mitigates this issue by verifying candidate tokens
+    in parallel from a smaller draft model, yet its strict exact-match verification
+    discards many semantically valid continuations. Moreover, existing training-based
+    SPD methods often suffer from performance degradation on out-of-distribution (OOD)
+    tasks. To this end, we propose Training-Free Loosely Speculative Decoding (FLy),
+    a novel method that loosens the rigid verification criterion by leveraging the
+    target model''s self-corrective behavior to judge whether a draft-target mismatch
+    remains semantically valid. FLy introduces a two-tier mechanism: an entropy-level
+    gate that identifies whether the current token allows multiple plausible alternatives
+    or is nearly deterministic, and a token-level deferred window that distinguishes
+    genuine errors from differently worded yet semantically correct variants. To further
+    reduce latency, we design a multi-level acceleration strategy that accelerates
+    not only the target model but also the drafter itself. Owing to its training-free
+    design, FLy composes seamlessly with arbitrary draft-target pairs and generalizes
+    across models and domains without hyperparameter re-tuning. Experiments show that
+    FLy preserves more than 99% of the target model''s accuracy while achieving an
+    average 2.81x speedup on Llama-3.1-70B-Instruct and 5.07x speedup on the 405B
+    variant. Notably, on out-of-domain datasets, our method remains highly effective
+    and outperforms the training-based method EAGLE-3 by 1.62x.'
+  abstract_cn: ''
+  related_code: ''
+- author: Yuxuan Zhou 0004, Fei Huang 0005, Heng Li, Fengyi Wu, Tianyu Wang, Jianwei
+    Zhang 0012, Junyang Lin, Zhi-Qi Cheng
+  title: Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ZhouHLWWZLC26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b06dbe97e29ba06bdfdb6949191d2591-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ZhouHLWWZLC26
+  abstract: Verification is a key bottleneck in improving inference speed while maintaining
+    distribution fidelity in Speculative Decoding. Recent work has shown that sequence-level
+    verification leads to a higher number of accepted tokens compared to token-wise
+    verification. However, existing solutions often rely on surrogate approximations
+    or are constrained by partial information, struggling with joint intractability.
+    In this work, we propose Hierarchical Speculative Decoding (HSD), a provably lossless
+    verification method that significantly boosts the expected number of accepted
+    tokens and overcomes joint intractability by balancing excess and deficient probability
+    mass across accessible branches. Our extensive large-scale experiments demonstrate
+    that HSD yields consistent improvements in acceptance rates across diverse model
+    families and benchmarks. Moreover, its strong explainability and generality make
+    it readily integrable into a wide range of speculative decoding frameworks. Notably,
+    integrating HSD into EAGLE-3 yields over a 12% performance gain, establishing
+    state-of-the-art decoding efficiency without compromising distribution fidelity.
+    Code is available at https://github.com/ZhouYuxuanYX/Hierarchical-Speculative-Decoding.
+  abstract_cn: ''
+  related_code: https://github.com/ZhouYuxuanYX/Hierarchical-Speculative-Decoding
+- author: Shijing Hu 0001, Jingyang Li, Zhihui Lu 0002, Pan Zhou 0002
+  title: 'Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative
+    Decoding.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuLLZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6e67ae290635d0874c4cb43ba2a2cfb-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuLLZ26
+  abstract: 'Speculative decoding accelerates large language model (LLM) inference
+    by letting a lightweight draft model propose multiple tokens that the target model
+    verifies in parallel. Yet existing training objectives optimize only a single
+    greedy draft path, while decoding follows a tree policy that re-ranks and verifies
+    multiple branches. This draft policy misalignment limits achievable speedups.
+    We introduce Group Tree Optimization (GTO), which aligns training with the decoding-time
+    tree policy through two components: (i) Draft Tree Reward, a sampling-free objective
+    equal to the expected acceptance length of the draft tree under the target model,
+    directly measuring decoding performance; (ii) Group-based Draft Policy Training,
+    a stable optimization scheme that contrasts trees from the current and a frozen
+    reference draft model, forming debiased group-standardized advantages and applying
+    a PPO-style surrogate along the longest accepted sequence for robust updates.
+    We further prove that increasing our Draft Tree Reward provably improves acceptance
+    length and speedup. Across dialogue (MT-Bench), code (HumanEval), and math (GSM8K),
+    and multiple LLMs (e.g., LLaMA-3.1-8B, LLaMA-3.3-70B, Vicuna-1.3-13B, DeepSeek-R1-Distill-LLaMA-8B,
+    Qwen3-8B), GTO increases acceptance length by (7.4%) and yields an additional
+    (7.7%) speedup over prior state-of-the-art EAGLE-3. By bridging draft policy misalignment,
+    GTO offers a practical, general solution for efficient LLM inference. Code and
+    draft models are available at https://github.com/hsj576/GTO.'
+  abstract_cn: ''
+  related_code: https://github.com/hsj576/GTO
+- author: Feiye Huo, Jianchao Tan, Jiahao Liu, Zixu Jiang, Jiacheng Li, Jingang Wang,
+    Xunliang Cai, Shengli Sun
+  title: 'RepSpec: Structural Re-parameterized Draft Model Training for Speculative
+    Decoding.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuoTLJLWCS26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d70ea003729b440b89a2f958a5554c1f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuoTLJLWCS26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Yongchang Hao, Lili Mou
+  title: 'Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance
+    Speculative Sampling.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HaoM26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HaoM26
+  abstract: Speculative sampling (SpS) has been successful in accelerating the decoding
+    throughput of auto-regressive large language models by leveraging smaller draft
+    models. SpS strictly enforces the generated distribution to match that of the
+    verifier LLM. This is unnecessarily restrictive as slight variations of the verifier's
+    distribution, such as sampling with top-$k$ or temperature, would also be acceptable.
+    Typical acceptance sampling (TAS) alleviates this issue by accepting more tokens
+    using entropy-based heuristics. However, this approach distorts the verifier distribution,
+    potentially degrading output quality when the verifier encodes critical information.
+    In this work, we formalize the speculative sampling algorithm through the lens
+    of constrained optimization. Based on this formulation, we propose Cactus (constrained
+    acceptance speculative sampling), a method that guarantees controlled divergence
+    from the verifier distribution and increasing acceptance rates. Empirical results
+    across a wide range of benchmarks confirm the effectiveness of our approach.
   abstract_cn: ''
   related_code: ''
 speculative%20decod%20venue%3AAAAI%3A:
@@ -67907,6 +70351,92 @@ speculative%20decod%20venue%3ACVPR%3A:
     at https://github.com/KangJialiang/SJD-PAC.
   abstract_cn: ''
   related_code: https://github.com/KangJialiang/SJD-PAC
+- author: Haotian Dong, Ye Li 0016, Rongwei Lu, Chen Tang, Shu-Tao Xia, Zhi Wang 0001
+  title: 'VVS: Accelerating Speculative Decoding for Visual Autoregressive Generation
+    via Partial Verification Skipping.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/DongLLTXW26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Dong_VVS_Accelerating_Speculative_Decoding_for_Visual_Autoregressive_Generation_via_Partial_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/DongLLTXW26
+  abstract: 'Visual autoregressive (AR) generation models have demonstrated strong
+    potential for image generation, yet their next-token-prediction paradigm introduces
+    considerable inference latency. Although speculative decoding (SD) has been proven
+    effective for accelerating visual AR models, its "draft one step, then verify
+    one step" paradigm prevents a direct reduction in the number of forward passes,
+    limiting its acceleration potential. Motivated by the interchangeability of visual
+    tokens, we explore verification skipping in the SD process for the first time
+    to explicitly cut the number of target model forward passes, thereby reducing
+    inference latency. By analyzing the characteristics of the drafting stage, we
+    observe that verification redundancy and stale feature reusability are key factors
+    to maintain generation quality while improving speed for verification-free steps.
+    Inspired by these two observations, we propose a novel SD framework VVS to accelerate
+    visual AR model via partial verification skipping, which integrates three complementary
+    modules: (1) a verification-free token selector with dynamic truncation, (2) token-level
+    feature caching and reuse, and (3) fine-grained skipped step scheduling. Consequently,
+    VVS reduces the number of target model forward passes by $2.8\times$ relative
+    to vanilla AR decoding while maintaining competitive generation quality, offering
+    a superior speed-quality trade-off over conventional SD frameworks and revealing
+    strong potential to reshape the SD paradigm. Our code is available at https://github.com/HyattDD/VVS.'
+  abstract_cn: ''
+  related_code: https://github.com/HyattDD/VVS
+- author: Quan Kong, Yuhao Shen, Yicheng Ji, Huan Li, Cong Wang
+  title: 'ParallelVLM: Lossless Video-LLM Acceleration with Visual Alignment Aware
+    Parallel Speculative Decoding.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/KongSJLW26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Kong_ParallelVLM_Lossless_Video-LLM_Acceleration_with_Visual_Alignment_Aware_Parallel_Speculative_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/KongSJLW26
+  abstract: Although current Video-LLMs achieve impressive performance in video understanding
+    tasks, their autoregressive decoding efficiency remains constrained by the massive
+    number of video tokens. Visual token pruning can partially ease this bottleneck,
+    yet existing approaches still suffer from information loss and yield only modest
+    acceleration in decoding. In this paper, we propose ParallelVLM, a training-free
+    draft-then-verify speculative decoding framework that overcomes both mutual waiting
+    and limited speedup-ratio problems between draft and target models in long-video
+    settings. ParallelVLM features two parallelized stages that maximize hardware
+    utilization and incorporate an Unbiased Verifier-Guided Pruning strategy to better
+    align the draft and target models by eliminating the positional bias in attention-guided
+    pruning. Extensive experiments demonstrate that ParallelVLM effectively expands
+    the draft window by $1.6\sim1.8\times$ with high accepted lengths, and accelerates
+    various video understanding benchmarks by 3.36$\times$ on LLaVA-Onevision-72B
+    and 2.42$\times$ on Qwen2.5-VL-32B compared with vanilla autoregressive decoding.
+  abstract_cn: ''
+  related_code: ''
+- author: Elia Peruzzo, Guillaume Sautière, Amirhossein Habibian
+  title: Multi-Scale Local Speculative Decoding for Image Generation.
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/PeruzzoSH26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Peruzzo_Multi-Scale_Local_Speculative_Decoding_for_Image_Generation_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/PeruzzoSH26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Senyao Li, Haozhao Wang, Zhaobai Jiang, Zhanbo Jin, Hao Fan, Ruixuan Li
+    0001
+  title: 'E$^2$-SCI: Elastic Edge-Cloud Speculative Decoding via Credit Inertia.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/LiWJJFL26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Li_E2-SCI_Elastic_Edge-Cloud_Speculative_Decoding_via_Credit_Inertia_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/LiWJJFL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 speculative%20decod%20venue%3AICCV%3A:
 - author: Junhyuk So, Juncheol Shin, Hyunho Kook, Eunhyeok Park
   title: Grouped Speculative Decoding for Autoregressive Image Generation.
@@ -68903,6 +71433,125 @@ KV%20cache%20venue%3AICLR%3A:
     memory while achieving lower validation perplexity than the standard Transformer
     decoder, establishing it as a memory-efficient, high-performance architectural
     alternative.'
+  abstract_cn: ''
+  related_code: ''
+- author: Ngoc Bui, Shubham Sharma, Simran Lamba, Saumitra Mishra, Rex Ying
+  title: 'Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/BuiSLMY26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c3887741ee4e655494770be95303383f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/BuiSLMY26
+  abstract: Memory and computation remain core bottlenecks in long-horizon LLM inference
+    due to the quadratic cost of self-attention and the ever-growing key-value (KV)
+    cache. Existing strategies for memory-bounded inference, such as quantization,
+    offloading, or heuristic KV eviction, either incur high orchestration costs or
+    rely on unreliable attention-based proxies of importance. We propose TRIM-KV,
+    a novel approach that learns each token's intrinsic importance at creation time
+    via a lightweight retention gate. Each gate predicts a scalar retention score
+    that decays over time, reflecting the long-term utility of the token for a specific
+    layer and head. Tokens with low scores are evicted when the memory budget is exceeded,
+    ensuring that the cache always contains the most critical tokens. TRIM-KV is trained
+    efficiently through distillation from a frozen LLM combined with a capacity loss,
+    requiring only gate fine-tuning and adding negligible inference overhead. Across
+    mathematical reasoning (GSM8K, MATH-500, AIME24), procedural generation (LongProc),
+    conversational long-memory benchmarks (LongMemEval), and long-context understanding
+    (LongBenchV2 and SCBench), TRIM-KV consistently outperforms strong eviction and
+    learnable retrieval baselines, especially in low-memory regimes. Remarkably, it
+    even surpasses full-cache models in some settings, showing that selective retention
+    can serve as a form of regularization, suppressing noise from uninformative tokens.
+    Qualitative analyses further reveal that learned retention scores align with human
+    intuition, naturally recovering heuristics such as sink tokens, sliding windows,
+    and gist compression without explicit design. Beyond efficiency, retention scores
+    provide insights into layer- and head-specific roles, suggesting a new path toward
+    LLM interpretability.
+  abstract_cn: ''
+  related_code: ''
+- author: Zeyu Xing 0002, Xing Li 0023, Huiling Zhen, Mingxuan Yuan, Sinno Jialin
+    Pan
+  title: Beyond Speedup - Utilizing KV Cache for Sampling and Reasoning.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/XingLZYP26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d147f24cac1b6cd88753ca830e462bdc-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/XingLZYP26
+  abstract: 'KV caches, typically used only to speed up autoregressive decoding, encode
+    contextual information that can be reused for downstream tasks at no extra cost.
+    We propose treating the KV cache as a lightweight representation, eliminating
+    the need to recompute or store full hidden states. Despite being weaker than dedicated
+    embeddings, KV-derived representations are shown to be sufficient for two key
+    applications: \textbf{(i) Chain-of-Embedding}, where they achieve competitive
+    or superior performance on Llama-3.1-8B-Instruct and Qwen2-7B-Instruct; and \textbf{(ii)
+    Fast/Slow Thinking Switching}, where they enable adaptive reasoning on Qwen3-8B
+    and DeepSeek-R1-Distil-Qwen-14B, reducing token generation by up to $5.7\times$
+    with minimal accuracy loss. Our findings establish KV caches as a free, effective
+    substrate for sampling and reasoning, opening new directions for representation
+    reuse in LLM inference. Code: https://github.com/cmd2001/ICLR2026_KV-Embedding.'
+  abstract_cn: ''
+  related_code: https://github.com/cmd2001/ICLR2026_KV-Embedding
+- author: Yuzhen Mao, Qitong Wang 0003, Martin Ester, Ke Li 0011
+  title: 'IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/MaoWEL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/94de1ef32f1b564b885720ab89fd95af-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/MaoWEL26
+  abstract: Key-Value (KV) cache plays a crucial role in accelerating inference in
+    large language models (LLMs) by storing intermediate attention states and avoiding
+    redundant computation during autoregressive generation. However, its memory footprint
+    scales linearly with sequence length, often leading to severe memory bottlenecks
+    on resource-constrained hardware. Prior work has explored offloading KV cache
+    to the CPU while retaining only a subset on the GPU, but these approaches often
+    rely on imprecise token selection and suffer performance degradation in long-generation
+    tasks such as chain-of-thought reasoning. In this paper, we propose a novel KV
+    cache management strategy, IceCache, which integrates semantic token clustering
+    with PagedAttention. By organizing semantically related tokens into contiguous
+    memory regions managed by a hierarchical, dynamically updatable data structure,
+    our method enables more efficient token selection and better utilization of memory
+    bandwidth during CPU-GPU transfers. Experimental results on LongBench show that,
+    with a 256-token budget, IceCache maintains 99% of the original accuracy achieved
+    by the full KV cache model. Moreover, compared to other offloading-based methods,
+    IceCache attains competitive or even superior latency and accuracy while using
+    only 25% of the KV cache token budget, demonstrating its effectiveness in long-sequence
+    scenarios. The code is available on our project website at https://yuzhenmao.github.io/IceCache/.
+  abstract_cn: ''
+  related_code: ''
+- author: Anna Kuzina, Maciej Pióro, Babak Ehteshami Bejnordi
+  title: 'KaVa: Latent Reasoning via Compressed KV-Cache Distillation.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/KuzinaPB26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/d2ca35069eb6e9cbd2a37bf90ba9091c-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/KuzinaPB26
+  abstract: Large Language Models (LLMs) excel at multi-step reasoning problems with
+    explicit chain-of-thought (CoT), but verbose traces incur significant computational
+    costs and memory overhead, and often carry redundant, stylistic artifacts. Latent
+    reasoning has emerged as an efficient alternative that internalizes the thought
+    process, but it suffers from a critical lack of supervision, limiting its effectiveness
+    on complex, natural-language reasoning traces. In this work we propose KaVa, the
+    first framework that bridges this gap by distilling knowledge directly from a
+    compressed KV-cache of the teacher into a latent-reasoning student via self-distillation,
+    leveraging the representational flexibility of continuous latent tokens to align
+    stepwise KV trajectories. We show that the abstract, unstructured knowledge within
+    compressed KV-cache, which lacks direct token correspondence, can serve as a rich
+    supervisory signal for a latent reasoning student. Empirically, the approach consistently
+    outperforms strong latent baselines, exhibits markedly smaller degradation from
+    equation-only to natural-language traces, and scales to larger backbones while
+    preserving efficiency. These results establish compressed KV-cache distillation
+    as a scalable supervision signal for latent reasoning, combining the accuracy
+    of CoT-trained teachers with the efficiency and deployability of latent inference.
   abstract_cn: ''
   related_code: ''
 KV%20cache%20venue%3AAAAI%3A:
@@ -70251,9 +72900,53 @@ KV%20cache%20venue%3ACVPR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Junbin Xiao, Jiajun Chen, Tianxiang Sun, Xun Yang 0001, Angela Yao
+  title: 'MuKV: Multi-Grained KV Cache Compression for Long Streaming Video Question-Answering.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/XiaoCSYY26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_MuKV_Multi-Grained_KV_Cache_Compression_for_Long_Streaming_Video_Question-Answering_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/XiaoCSYY26
+  abstract: Long streaming video QA remains challenging due to growing visual tokens
+    and limited reasoning length of large language models (LLMs). KV-caching stores
+    the Key-Value (KV) of the historical tokens via LLM prefill and enables more efficient
+    streaming QA. However, existing methods cache every one or two frames, causing
+    redundant memory usage and losing fine-grained spatial details within frame or
+    temporal contexts across frames. This paper proposes MuKV, a method that features
+    a multi-grained KV cache compression module and a semi-hierarchical retrieval
+    approach to improve both efficiency and accuracy for long streaming VideoQA. For
+    the offline KV cache, MuKV extracts visual representations at patch-, frame-,
+    and segment-levels. The multiple levels of granularity preserve both local cues
+    and global temporal context, while maintaining efficiency with a dual signal token
+    compression mechanism guided by self-attention and frequency. For online QA, MuKV
+    designs a semi-hierarchical retrieval method to retrieve relevant KV caches for
+    answer generation. Experiments on long-streaming VideoQA benchmarks show that
+    MuKV significantly improves answer accuracy, without sacrificing memory and online
+    QA efficiency. Moreover, our compression mechanism alone brings consistent benefits
+    across answer accuracy, memory, and QA efficiency over baselines, showcasing highly
+    effective contribution.
+  abstract_cn: ''
+  related_code: ''
 KV%20cache%20venue%3AICCV%3A: []
 KV%20cache%20venue%3AECCV%3A: []
-KV%20cache%20venue%3AOSDI%3A: []
+KV%20cache%20venue%3AOSDI%3A:
+- author: Shutian Luo, Haiying Shen
+  title: 'No Buffer, No Bottleneck: Efficient Zero-Copy KV Cache Offloading for Long-Context
+    LLMs.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/LuoS26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/luo
+  url: https://dblp.org/rec/conf/osdi/LuoS26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 KV%20cache%20venue%3ASOSP%3A: []
 KV%20cache%20streamid%3Aconf%2Feurosys%3A: []
 KV%20cache%20streamid%3Aconf%2Fusenix%3A:
@@ -71739,6 +74432,136 @@ mixture%20of%20experts%20venue%3AICLR%3A:
     the use of $\mathrm{ReLU}$ activation and $\ell_2$-normalization in $\mathrm{KERN}$
     router function.} Comprehensive experiments in MoE and LLM validate the effectiveness
     of the proposed FFN-style router function \methodNorm.
+  abstract_cn: ''
+  related_code: ''
+- author: Shwai He, Weilin Cai, Jiayi Huang 0001, Ang Li 0005
+  title: 'Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of
+    Experts.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HeCHL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/94e845868a9ace4bc239d0c529d32f4c-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HeCHL26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Houyi Li, Ka Man Lo, Shijie Xuyang, Ziqi Wang, Wenzhen Zheng, Haocheng Zhang,
+    Zhao Li 0007, Shuigeng Zhou, Xiangyu Zhang 0005, Daxin Jiang
+  title: Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiLXWZZLZZJ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/9cc31843e462534ea65c8edfe85741c2-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiLXWZZLZZJ26
+  abstract: Mixture-of-Experts (MoE) language models dramatically expand model capacity
+    and achieve remarkable performance without increasing per-token compute. However,
+    can MoEs surpass dense architectures under strictly equal resource constraints
+    -- that is, when the total parameter count, training compute, and data budget
+    are identical? This question remains under-explored despite its significant practical
+    value and potential. In this paper, we propose a novel perspective and methodological
+    framework to study this question thoroughly. First, we comprehensively investigate
+    the architecture of MoEs and achieve an optimal model design that maximizes the
+    performance. Based on this, we subsequently find that an MoE model with activation
+    rate in an optimal region is able to outperform its dense counterpart under the
+    same total parameter, training compute and data resource. More importantly, this
+    optimal region remains consistent across different model sizes. Although additional
+    amount of data turns out to be a trade-off for enhanced performance, we show that
+    this can be resolved via reusing data. We validate our findings through extensive
+    experiments, training nearly 200 language models at 2B scale and over 50 at 7B
+    scale, cumulatively processing 50 trillion tokens. All model checkpoints are publicly
+    available.
+  abstract_cn: ''
+  related_code: ''
+- author: Yupu Gu, Rongzhe Wei, Andy Zhu, Pan Li 0005
+  title: 'MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts
+    LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/GuWZL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/da8abfd153886b745278b40b5df0be93-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/GuWZL26
+  abstract: Knowledge editing (KE) enables precise modifications to factual content
+    in large language models (LLMs). Existing KE methods are largely designed for
+    dense architectures, limiting their applicability to the increasingly prevalent
+    sparse Mixture-of-Experts (MoE) models that underpin modern scalable LLMs. Although
+    MoEs offer strong efficiency and capacity scaling, naively adapting dense-model
+    editors is both computationally costly and prone to routing distribution shifts
+    that undermine stability and consistency. To address these challenges, we introduce
+    MoEEdit, the first routing-stable framework for parameter-modifying knowledge
+    editing in MoE LLMs. Our method reparameterizes expert updates via per-expert
+    null-space projections that keep router inputs invariant and thereby suppress
+    routing shifts. The resulting block-structured optimization is solved efficiently
+    with a block coordinate descent (BCD) solver. Experiments show that MoEEdit attains
+    state-of-the-art efficacy and generalization while preserving high specificity
+    and routing stability, with superior compute and memory efficiency. These results
+    establish a robust foundation for scalable, precise knowledge editing in sparse
+    LLMs and underscore the importance of routing-stable interventions.
+  abstract_cn: ''
+  related_code: ''
+- author: Zunhai Su, Qingyuan Li, HaoZhang, Weihao Ye, Qibo Xue, Yulei Qian, Ngai
+    Wong 0001, Kehong Yuan
+  title: Unveiling Super Experts in Mixture-of-Experts Large Language Models.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/SuLHYXQWY26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c01b90b643d0e877cff0f34cbe27410f-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/SuLHYXQWY26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Ya Shen, Gang Chen, Hui Ma, Mengjie Zhang
+  title: Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ShenCMZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f82526e95f7effb92f6a24f282ace472-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ShenCMZ26
+  abstract: Workflow scheduling in cloud computing demands the intelligent allocation
+    of dynamically arriving, graph-structured workflows with varying deadlines onto
+    ever-changing virtual machine resources. However, existing deep reinforcement
+    learning (DRL) schedulers remain limited by rigid, single-path inference architectures
+    that struggle to handle diverse scheduling scenarios. We introduce $\textbf{DEFT}$
+    ($\textbf{D}$eadline-p$\textbf{E}$rceptive Mixture-o$\textbf{F}$-Exper$\textbf{t}$s),
+    an innovative DRL policy architecture that leverages a specialized mixture of
+    experts, each trained to manage different levels of deadline tightness. To our
+    knowledge, DEFT is the first to introduce and validate a Mixture-of-Experts architecture
+    for dynamic cloud workflow scheduling. By adaptively routing decisions through
+    the most appropriate experts, DEFT is capable of meeting a broad spectrum of deadline
+    requirements that no single expert can achieve. Central to DEFT is a $\textbf{graph-adaptive}$
+    gating mechanism that encodes workflow DAGs, task states, and VM conditions, using
+    cross-attention to guide expert activation in a fine-grained, deadline-sensitive
+    manner. Experiments on dynamic cloud workflow benchmarks demonstrate that DEFT
+    significantly reduces execution cost and deadline violations, outperforming multiple
+    state-of-the-art DRL baselines.
+  abstract_cn: ''
+  related_code: ''
+- author: Taishi Nakamura, Satoki Ishikawa, Masaki Kawamura, Okamoto, Daisuke Nohara,
+    Jun Suzuki 0001, Rio Yokota
+  title: Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/NakamuraIKONSY26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/ab5492f57995409351cbf1a1cdf5f1a4-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/NakamuraIKONSY26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 mixture%20of%20experts%20venue%3AAAAI%3A:
@@ -74283,6 +77106,21 @@ mixture%20of%20experts%20venue%3ACVPR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Zhenjie Yang 0001, Yilin Chai, Xiaosong Jia, Qifeng Li, Yuqian Shao, Xuekai
+    Zhu, Haisheng Su, Junchi Yan
+  title: 'DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End
+    Autonomous Driving.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/YangCJLSZSY26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DriveMoE_Mixture-of-Experts_for_Vision-Language-Action_Model_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/YangCJLSZSY26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 mixture%20of%20experts%20venue%3AICCV%3A:
 - author: Linshen Liu, Boyan Su, Junyue Jiang, Guanlin Wu, Cong Guo 0003, Ceyu Xu,
     Hao (Frank) Yang
@@ -74512,7 +77350,40 @@ mixture%20of%20experts%20venue%3AECCV%3A:
     efficient image coding.
   abstract_cn: ''
   related_code: ''
-mixture%20of%20experts%20venue%3AOSDI%3A: []
+mixture%20of%20experts%20venue%3AOSDI%3A:
+- author: Wenxin Wang, Yule Hou, Yu Ji 0002, Peng Qu 0001, Youhui Zhang 0001
+  title: Achieving Cloud-Grade SLOs for Local Mixture-of-Experts Inference through
+    CPU-GPU Hybrid Design.
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/WangHJQZ26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/wang-wenxin
+  url: https://dblp.org/rec/conf/osdi/WangHJQZ26
+  abstract: 'Local deployment of large Mixture-of-Experts (MoE) models falls short
+    of the service quality achieved in cloud-scale environments, even under low-concurrency
+    workloads. We identify four key gaps in local MoE inference: reliance on capacity-reduced
+    models (quantized, distilled, rerouted), inability to meet 30-second TTFT for
+    long prefills (more than 12K), sub-baseline decode throughput (under 20 tokens/s),
+    and poor concurrency under mixed prefill-decode and batched decode workloads.
+    We present a CPU-GPU hybrid system that achieves cloud-level SLOs on dual-socket
+    commodity CPUs and consumer GPUs by (1) stream-loading prefill (SLP), boosting
+    prefill throughput to 1,200 tokens/s and enabling 32K prompts within 30 seconds;
+    (2) distributed SLP (DSLP) with SmallEP expert parallelism, reaching 1,800 tokens/s
+    and 45K prompts in 30 seconds on two RTX 5090s; (3) intra-node prefill-decode
+    disaggregation with zero-copy shared weights and a dual-batch attention-MoE overlap
+    scheme, sustaining concurrency with under 15 percent latency increase and 50 percent
+    throughput gains; (4) an AVX-512-optimized FP8 GEMV kernel, enabling native CPU
+    FP8 inference while delivering 4-5x lower CPU latency; and (5) fine-grained CPU
+    parallelism that attains 28 tokens/s on INT4 DeepSeek-V3 and 21.5 tokens/s on
+    intact FP8 V3. Evaluations show our system delivers cloud-level QoS for flagship
+    MoE models on consumer CPU-GPU platforms, reshaping local deployment with intact,
+    original-precision inference and enabling high-quality, cost-effective access
+    without datacenter infrastructure.'
+  abstract_cn: ''
+  related_code: ''
 mixture%20of%20experts%20venue%3ASOSP%3A: []
 mixture%20of%20experts%20streamid%3Aconf%2Feurosys%3A:
 - author: Chao Jin 0007, Ziheng Jiang, Zhihao Bai, Zheng Zhong, Juncai Liu, Xiang
@@ -76887,6 +79758,126 @@ long%20context%20venue%3AICLR%3A:
     MemAgent has demonstrated superb long-context capabilities, being able to extrapolate
     from an 8K context trained on 32K text to a 3.5M QA task with performance loss
     < 5% and achieves 95%+ in 512K RULER test.
+  abstract_cn: ''
+  related_code: ''
+- author: Seongwoong Shim, Myunsoo Kim, Jae Hyeon Cho, Byung-Jun Lee 0001
+  title: 'Beyond RAG vs. Long-Context: Learning Distraction-Aware Retrieval for Efficient
+    Knowledge Grounding.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ShimKCL26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c7201deff8d507a8fe2e86d34094e154-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ShimKCL26
+  abstract: 'Retrieval-Augmented Generation (RAG) is a framework for grounding Large
+    Language Models (LLMs) in external, up-to-date information. However, recent advancements
+    in context window size allow LLMs to process inputs of up to 128K tokens or more,
+    offering an alternative strategy: supplying the full document context directly
+    to the model, rather than relying on RAG to retrieve a subset of contexts. Nevertheless,
+    this emerging alternative strategy has notable limitations: (i) it is token-inefficient
+    to handle large and potentially redundant contexts; (ii) it exacerbates the `lost
+    in the middle'' phenomenon; and (iii) under limited model capacity, it amplifies
+    distraction, ultimately degrading LLM output quality. In this paper, we propose
+    LDAR (Learning Distraction-Aware Retrieval), an adaptive retriever that learns
+    to retrieve contexts in a way that mitigates interference from distracting passages,
+    thereby achieving significantly higher performance with reduced token usage compared
+    to long-context approaches. Extensive experiments across diverse LLM architectures
+    and six knowledge-intensive benchmarks demonstrate the effectiveness and robustness
+    of our approach, highlighting the importance of balancing the trade-off between
+    information coverage and distraction.'
+  abstract_cn: ''
+  related_code: ''
+- author: Yuchen Yan, Yongliang Shen 0001, Yang Liu 0098, Jin Jiang, Mengdi Zhang
+    0002, Jian Shao 0001, Yueting Zhuang
+  title: 'InftyThink: Breaking the Length Limits of Long-Context Reasoning in Large
+    Language Models.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/YanSLJZSZ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/af1fd844255b6bc846efa1bec0eb6411-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/YanSLJZSZ26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Zihao Huang 0009, Yu Bao, Qiyang Min, Siyan Chen, Ran Guo, Hongzhi Huang,
+    Defa Zhu, Banggu Wu, Yutao Zeng, Zhou Xun, Siyuan Qiao
+  title: 'UltraMemV2: Memory Networks Scaling to 120B Parameters with Superior Long-Context
+    Learning.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/HuangBMCGHZWZXQ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bfc03f077688d8885c0a9389d77616d0-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/HuangBMCGHZWZXQ26
+  abstract: 'While Mixture of Experts (MoE) models achieve remarkable efficiency by
+    activating only subsets of parameters, they suffer from high memory access costs
+    during inference. Memory-layer architectures offer an appealing alternative with
+    very few memory access, but previous attempts like UltraMem have only matched
+    the performance of 2-expert MoE models, falling significantly short of state-of-the-art
+    8-expert configurations. We present UltraMemV2, a redesigned memory-layer architecture
+    that closes this performance gap. Our approach introduces five key improvements:
+    integrating memory layers into every transformer block, simplifying value expansion
+    with single linear projections, adopting FFN-based value processing from PEER,
+    implementing principled parameter initialization, and rebalancing memory-to-FFN
+    computation ratios. Through extensive evaluation, we demonstrate that UltraMemV2
+    achieves performance parity with 8-expert MoE models under same computation and
+    parameters but significantly low memory access. Notably, UltraMemV2 shows superior
+    performance on memory-intensive tasks, with improvements of +1.6 points on long-context
+    memorization, +6.2 points on multi-round memorization, and +7.9 points on in-context
+    learning. We validate our approach at scale with models up to 2.5B activated parameters
+    from 120B total parameters, and establish that activation density has greater
+    impact on performance than total sparse parameter count. Our work brings memory-layer
+    architectures to performance parity with state-of-the-art MoE models, presenting
+    a compelling alternative for efficient sparse computation.'
+  abstract_cn: ''
+  related_code: ''
+- author: Xiaoran Liu, Yuerong Song, Zhigeng Liu, Zengfeng Huang, Qipeng Guo, Zhaoxiang
+    Liu, Shiguo Lian, Ziwei He, Xipeng Qiu
+  title: 'Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context
+    LLMs.'
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/LiuSLHGLLHQ26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/cea5c4a422fd4e8b77fe3246559b34b1-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/LiuSLHGLLHQ26
+  abstract: Rotary Position Embeddings (RoPE) have become a standard for encoding
+    sequence order in Large Language Models (LLMs) by applying rotations to query
+    and key vectors in the complex plane. Standard implementations, however, utilize
+    only the real component of the complex-valued dot product for attention score
+    calculation. This simplification discards the imaginary component, which contains
+    valuable phase information, leading to a potential loss of relational details
+    crucial for modeling long-context dependencies. In this paper, we propose an extension
+    that re-incorporates this discarded imaginary component. Our method leverages
+    the full complex-valued representation to create a dual-component attention score.
+    We theoretically and empirically demonstrate that this approach enhances the modeling
+    of long-context dependencies by preserving more positional information. Furthermore,
+    evaluations on a suite of long-context language modeling benchmarks show that
+    our method consistently improves performance over the standard RoPE, with the
+    benefits becoming more significant as context length increases. The code is available
+    at https://github.com/OpenMOSS/rope_pp.
+  abstract_cn: ''
+  related_code: https://github.com/OpenMOSS/rope_pp
+- author: Seonghwan Choi, Beomseok Kang, Dongwon Jo, Jae-Joon Kim
+  title: Retrospective Sparse Attention for Efficient Long-Context Generation.
+  venue: ICLR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: ''
+  key: conf/iclr/ChoiKJK26
+  doi: ''
+  ee: https://proceedings.iclr.cc/paper_files/paper/2026/hash/f4daa773a5bb2d562a9204a7e2225a67-Abstract-Conference.html
+  url: https://dblp.org/rec/conf/iclr/ChoiKJK26
+  abstract: ''
   abstract_cn: ''
   related_code: ''
 long%20context%20venue%3AAAAI%3A:
@@ -80373,6 +83364,20 @@ long%20context%20venue%3ACVPR%3A:
   abstract: ''
   abstract_cn: ''
   related_code: ''
+- author: Junjun Hu, Xinda Xue, Botao Ren, Minghua Luo, Jintao Chen, Haochen Bai,
+    Liangliang You, Mu Xu
+  title: 'AstraNav-Memory: Contexts Compression for Long Memory.'
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/HuXRLCBYX26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/HuXRLCBYX26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
 long%20context%20venue%3AICCV%3A:
 - author: Goeric Huybrechts, Srikanth Ronanki, Sai Muralidhar Jayanthi, Jack FitzGerald,
     Srinivasan Veeravanallur
@@ -82007,6 +85012,53 @@ RDMA%20venue%3AOSDI%3A:
     requires state transfer, MITOSIS improves its execution time by 86%.
   abstract_cn: ''
   related_code: ''
+- author: Yuehao Hu, Jiatang Zhou, Tianzheng Wang 0001, Keval Vora
+  title: 'FARLock: Asymmetric RDMA Locking Made Fair.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/HuZWV26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/hu-yuehao
+  url: https://dblp.org/rec/conf/osdi/HuZWV26
+  abstract: ''
+  abstract_cn: ''
+  related_code: ''
+- author: Maximilian Jakob Heer, Benjamin Ramhorst, Yu Zhu, Luhao Liu, Zhiyi Hu, Jonas
+    Dann, Gustavo Alonso
+  title: 'RoCE BALBOA: Service-Enhanced RDMA Offload Engine for Data Center SmartNICs.'
+  venue: OSDI
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/osdi/HeerRZLHDA26
+  doi: ''
+  ee: https://www.usenix.org/conference/osdi26/presentation/heer
+  url: https://dblp.org/rec/conf/osdi/HeerRZLHDA26
+  abstract: Data-intensive applications in data centers, especially machine learning
+    (ML), have made the network a bottleneck, which in turn has motivated the development
+    of more efficient network protocols and infrastructure. For instance, remote direct
+    memory access (RDMA) has become the standard protocol for data transport in the
+    cloud as it minimizes data copies and reduces CPU-utilization via host-bypassing.
+    Similarly, an increasing amount of network functions and infrastructure have moved
+    to accelerators, SmartNICs, and in-network computing to bypass the CPU. In this
+    paper we explore the implementation and deployment of RoCE BALBOA, an open-source,
+    RoCE v2-compatible, scalable up to hundreds of queue-pairs, and 100G-capable RDMA-stack
+    that can be used as the basis for building accelerators and smartNICs. RoCE BALBOA
+    is customizable, opening up a design space and offering a degree of adaptability
+    not available in commercial products. We have deployed BALBOA in a cluster using
+    FPGAs and show that it has latency and performance characteristics comparable
+    to commercial NICs. We demonstrate its potential by exploring two classes of use
+    cases. One involves enhancements to the protocol for infrastructure purposes (encryption,
+    deep packet inspection using ML). The other showcases the ability to perform line-rate
+    compute offloads with deep pipelines by implementing commercial data preprocessing
+    pipelines for recommender systems that process the data as it arrives from the
+    network before transferring it directly to the GPU. These examples demonstrate
+    how BALBOA enables the exploration and development of SmartNICs and accelerators
+    operating on network data streams.
+  abstract_cn: ''
+  related_code: ''
 RDMA%20venue%3ASOSP%3A:
 - author: Artem Y. Polyakov, Gal Shalom, Asaf Schwartz, Aviad Yehezkel, Omri Ben David,
     Omri Kahalon, Ariel Shahar, Liran Liss
@@ -83419,7 +86471,38 @@ Kubernetes%20venue%3AISCA%3A: []
 Kubernetes%20venue%3AMICRO%3A: []
 Kubernetes%20venue%3AHPCA%3A: []
 Kubernetes%20streamid%3Ajournals%2Ftocs%3A: []
-Kubernetes%20streamid%3Ajournals%2Ftpds%3A: []
+Kubernetes%20streamid%3Ajournals%2Ftpds%3A:
+- author: Tarek Menouer, Christophe Cérin, Carlos Jaime Barrios Hernández
+  title: Innovative Node Autoscaling Mechanism in the Kubernetes Ecosystem.
+  venue: IEEE Trans. Parallel Distributed Syst.
+  year: '2026'
+  type: Journal Articles
+  access: ''
+  key: journals/tpds/MenouerCH26
+  doi: 10.1109/TPDS.2026.3732572
+  ee: https://doi.org/10.1109/TPDS.2026.3732572
+  url: https://dblp.org/rec/journals/tpds/MenouerCH26
+  abstract: 'In this paper, we examine the Cloud-HPC continuum from the perspective
+    of resource allocation and the execution of indistinguishable HPC and Cloud workloads.
+    After briefly analyzing Kubernetes, an open-source platform for orchestrating
+    containerized applications, we identified inefficiencies in resource usage resulting
+    from the continuous activation of all compute nodes. Next, we review existing
+    reactive autoscaling approaches, which can adjust the number of Kubernetes nodes
+    in real time but cannot anticipate future resource needs. To address this limitation,
+    the paper introduces a combination of proactive and reactive AI-driven autoscaling
+    methodologies that predict the number of compute nodes required by analyzing node
+    behavior during workflow execution. This approach optimizes resource utilization,
+    reduces operational costs, and maintains application performance in cloud environments.
+    It integrates seamlessly into the Kubernetes ecosystem with minimal modifications.
+    Furthermore, this study challenges the traditional notion of the HPC–cloud continuum
+    by exploring an extreme hypothesis: replacing the HPC scheduler with a cloud orchestrator.
+    The proposed autoscaling module can serve as a new computing node scheduler, integrated
+    with the default Kubernetes scheduler and potentially with HPC schedulers. Experimental
+    evaluations across diverse benchmarks confirm their effectiveness in improving
+    efficiency, reducing costs, and sustaining performance, benefiting Kubernetes
+    cluster administrators and end users.'
+  abstract_cn: ''
+  related_code: ''
 Kubernetes%20streamid%3Ajournals%2Ftacl%3A: []
 Kubernetes%20streamid%3Ajournals%2Fcoling%3A: []
 Kubernetes%20streamid%3Ajournals%2Fjmlr%3A: []
@@ -84035,7 +87118,37 @@ pipeline%20parallel%20venue%3AKDD%3A:
   related_code: ''
 pipeline%20parallel%20venue%3ASIGIR%3A: []
 pipeline%20parallel%20venue%3AWWW%3A: []
-pipeline%20parallel%20venue%3ACVPR%3A: []
+pipeline%20parallel%20venue%3ACVPR%3A:
+- author: Euisoo Jung, Byunghyun Kim, Hyunjin Kim, Seonghye Cho, Jae-Gil Lee
+  title: Accelerating Diffusion via Hybrid Data-Pipeline Parallelism Based on Conditional
+    Guidance Scheduling.
+  venue: CVPR
+  year: '2026'
+  type: Conference and Workshop Papers
+  access: open
+  key: conf/cvpr/JungKKCL26
+  doi: ''
+  ee: https://openaccess.thecvf.com/content/CVPR2026/html/Jung_Accelerating_Diffusion_via_Hybrid_Data-Pipeline_Parallelism_Based_on_Conditional_Guidance_CVPR_2026_paper.html
+  url: https://dblp.org/rec/conf/cvpr/JungKKCL26
+  abstract: Diffusion models have achieved remarkable progress in high-fidelity image,
+    video, and audio generation, yet inference remains computationally expensive.
+    Nevertheless, current diffusion acceleration methods based on distributed parallelism
+    suffer from noticeable generation artifacts and fail to achieve substantial acceleration
+    proportional to the number of GPUs. Therefore, we propose a hybrid parallelism
+    framework that combines a novel data parallel strategy, condition-based partitioning,
+    with an optimal pipeline scheduling method, adaptive parallelism switching, to
+    reduce generation latency and achieve high generation quality in conditional diffusion
+    models. The key ideas are to (i) leverage the conditional and unconditional denoising
+    paths as a new data-partitioning perspective and (ii) adaptively enable optimal
+    pipeline parallelism according to the denoising discrepancy between these two
+    paths. Our framework achieves $2.31\times$ and $2.07\times$ latency reductions
+    on SDXL and SD3, respectively, using two NVIDIA RTX~3090 GPUs, while preserving
+    image quality. This result confirms the generality of our approach across U-Net-based
+    diffusion models and DiT-based flow-matching architectures. Our approach also
+    outperforms existing methods in acceleration under high-resolution synthesis settings.
+    Code is available at https://github.com/kaist-dmlab/Hybridiff.
+  abstract_cn: ''
+  related_code: https://github.com/kaist-dmlab/Hybridiff
 pipeline%20parallel%20venue%3AICCV%3A: []
 pipeline%20parallel%20venue%3AECCV%3A: []
 pipeline%20parallel%20venue%3AOSDI%3A: []
