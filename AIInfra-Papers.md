@@ -1514,6 +1514,56 @@
 - Grouped Adaptive Weight Sharing (GAWS): An Inference-Efficient Adaptation Method for Large Language Models. [[PUB](https://doi.org/10.18653/v1/2026.findings-acl.1590)] [[CODE](https://github.com/SamsungLabs/GAWS)]
 - The Art of (Mis)alignment: How Fine-Tuning Methods Effectively Misalign and Realign LLMs in Post-Training. [[PUB](https://doi.org/10.18653/v1/2026.findings-acl.164)] [[CODE](https://github.com/zhangrui4041/The-Art-of-Mis-alignment)]
 
+#### EMNLP
+
+- AdaCode: Adaptive Lossless Compression for BFloat16 KV Cache. [[PUB](https://aclanthology.org/2026.emnlp-main.269/)]
+- AgentSpec: Speculative Decoding for Batch Inference of LLM Agents. [[PUB](https://aclanthology.org/2026.emnlp-main.585/)]
+- All for 1-Bit: Towards Genuine 1-Bit Post-Training Quantization for LLMs. [[PUB](https://aclanthology.org/2026.emnlp-main.590/)] [[CODE](https://github.com/Kishon-zzx/AF1)]
+- AnInter: Anti-Interference Training for Long Context Retrieval. [[PUB](https://aclanthology.org/2026.emnlp-main.214/)]
+- A³: Attention-Aware Accurate KV Cache Fusion for Fast Large Language Model Serving. [[PUB](https://aclanthology.org/2026.emnlp-main.113/)]
+- Beyond Prefix Answering: Parallel Infilling Reading for Long Contexts with Diffusion Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.282/)]
+- Beyond Tokens: Semantic-Aware Speculative Decoding for Efficient Inference by Probing Internal States. [[PUB](https://aclanthology.org/2026.emnlp-main.123/)]
+- Beyond: Better-than-Full-Precision KV Caches via Learnable Non-Uniform Quantization as Implicit Regularization. [[PUB](https://aclanthology.org/2026.emnlp-main.526/)]
+- Calibrated Tree-Structured Speculative Decoding: Mitigating Overconfidence via Path-Level Calibration. [[PUB](https://aclanthology.org/2026.emnlp-main.80/)]
+- CentralKV: Compressing Long-Context LLMs via Attention-Graph Centrality. [[PUB](https://aclanthology.org/2026.emnlp-main.382/)]
+- Cross-Decoder Retargeting of Soft Compressor for Long-Context Compression. [[PUB](https://aclanthology.org/2026.emnlp-main.373/)]
+- DART: Low-Latency Parallel Drafting with Continuity-Aware Tree Pruning for Speculative Decoding. [[PUB](https://aclanthology.org/2026.emnlp-main.492/)]
+- DebugLM: Learning Traceable Training Data Provenance for LLMs. [[PUB](https://aclanthology.org/2026.emnlp-main.182/)]
+- DocFollow: A Hierarchical Fine-Grained Constraints Following Benchmark in Long Contexts for LLMs. [[PUB](https://aclanthology.org/2026.emnlp-main.261/)]
+- DSEffi-Bench: Demystifying Large Language Models' Capability in Efficient Data Science Code Generation. [[PUB](https://aclanthology.org/2026.emnlp-main.318/)]
+- ECHO: Early-layer Collaborative Hierarchical Orchestration with Bonus Logits in Speculative Decoding. [[PUB](https://aclanthology.org/2026.emnlp-main.177/)] [[CODE](https://github.com/whucs21Mzy/ECHO)]
+- E³-Pruner: Towards Efficient, Economical, and Effective Layer Pruning for Large Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.38/)]
+- From Agent Skills to Executable Environments: Frontier-Targeted Training for Tool-Use LLMs. [[PUB](https://aclanthology.org/2026.emnlp-main.305/)]
+- From Rollouts to Recipes: Self-Contained Post-Training for LLMs. [[PUB](https://aclanthology.org/2026.emnlp-main.464/)]
+- Gavel: Agent Meets Checklist for Evaluating LLMs on Long-Context Legal Summarization. [[PUB](https://aclanthology.org/2026.emnlp-main.676/)]
+- HEAL: Latent Head Alignment for Post-Training Quantization of Large Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.326/)]
+- HIPPO: Accelerating Video Large Language Model Inference via Holistic-aware Parallel Speculative Decoding. [[PUB](https://aclanthology.org/2026.emnlp-main.155/)]
+- Last But Not Least: Boundary Attention CalibratiON for Multimodal KV Cache Compression. [[PUB](https://aclanthology.org/2026.emnlp-main.331/)]
+- LLM Summaries Systematically Distort Topic Distributions. [[PUB](https://aclanthology.org/2026.emnlp-main.309/)]
+- LLM-Based Adversarial Persuasion Attacks on Fact-Checking Systems. [[PUB](https://aclanthology.org/2026.emnlp-main.86/)]
+- LongFlow: Efficient KV Cache Compression for Reasoning Models. [[PUB](https://aclanthology.org/2026.emnlp-main.112/)]
+- MAS-on-the-Fly: In-Context Structural Adaptation of LLM-Based Multi-Agent Systems. [[PUB](https://aclanthology.org/2026.emnlp-main.187/)]
+- MiST: Mid-Training LLMs for Cybersecurity. [[PUB](https://aclanthology.org/2026.emnlp-main.652/)]
+- NestedKV: Nested Memory Routing for Long-Context KV Cache Compression. [[PUB](https://aclanthology.org/2026.emnlp-main.462/)]
+- One Size Does Not Fit All: Token-Wise Adaptive Compression for KV Cache. [[PUB](https://aclanthology.org/2026.emnlp-main.524/)]
+- OUTLETS: Output-Length Prediction from Speculative Decoding Backbones. [[PUB](https://aclanthology.org/2026.emnlp-main.366/)]
+- Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.426/)] [[CODE](https://github.com/menik1126/Prefilling-dLLM)]
+- PrimeTTT: Priming Test-Time Training for LLMs via Meta-Learned Initialization. [[PUB](https://aclanthology.org/2026.emnlp-main.271/)]
+- PRKV: Page Restructed KV Cache for High Accuracy and Efficiency LLM Generation. [[PUB](https://aclanthology.org/2026.emnlp-main.100/)]
+- SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference. [[PUB](https://aclanthology.org/2026.emnlp-main.648/)]
+- SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training. [[PUB](https://aclanthology.org/2026.emnlp-main.192/)]
+- Spexis: Speculative Lookahead Scheduling for LLM Inference. [[PUB](https://aclanthology.org/2026.emnlp-main.29/)] [[CODE](https://github.com/mlsys-seo/spexis)]
+- Survival-Guided Length Control for Efficient Diffusion Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.17/)]
+- TableCache: Primary Foreign Key Guided KV Cache Precomputation for Low Latency Text-to-SQL. [[PUB](https://aclanthology.org/2026.emnlp-main.459/)]
+- The Autonomy Tax: Defense Training Breaks LLM Agents. [[PUB](https://aclanthology.org/2026.emnlp-main.52/)]
+- ToolSpec: Accelerating Tool Calling via Schema-Aware and Retrieval-Augmented Speculative Decoding. [[PUB](https://aclanthology.org/2026.emnlp-main.409/)]
+- Towards Efficient Reasoning: Learning Causal Shortcuts for Diffusion Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.292/)] [[CODE](https://github.com/ZJUDianJin/Causal-Shortcuts-Learning)]
+- VTCBench: Can Vision-Language Models Understand Long Contexts with Vision-Text Compression?. [[PUB](https://aclanthology.org/2026.emnlp-main.145/)]
+- When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training. [[PUB](https://aclanthology.org/2026.emnlp-main.172/)]
+- Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety. [[PUB](https://aclanthology.org/2026.emnlp-main.73/)]
+- Why Are Some Emotions Harder for LLMs? Uncovering the Causal Mechanisms of Emotion Inference via Sparse Autoencoders. [[PUB](https://aclanthology.org/2026.emnlp-main.559/)]
+- YARD: Y-Architecture Register Decoding for Efficient Hallucination Mitigation in Large Vision-Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.298/)]
+
 #### EACL
 
 - Aleph-Alpha-GermanWeb: Improving German-language LLM pre-training with model-based data curation and synthetic data generation. [[PUB](https://doi.org/10.18653/v1/2026.eacl-long.58)]
@@ -1570,6 +1620,11 @@
 
 - A Survey on Memory-Efficient Fine-Tuning for Large Language Models. [[PUB](https://doi.org/10.1162/tacl.a.692)]
 - Data Foundations of Long-Context Language Models: A Survey. [[PUB](https://doi.org/10.1162/tacl.a.775)]
+- Fair-GPTQ: Bias-Aware Quantization for Large Language Models. [[PUB](https://doi.org/10.1162/tacl.a.816)]
+- Geometric Signatures of Post-Training in LLM Reasoning Trajectories: Separating Observability from Transferability. [[PUB](https://doi.org/10.1162/tacl.a.819)]
+- Humans and LLMs Diverge on Probabilistic Inferences. [[PUB](https://doi.org/10.1162/tacl.a.791)]
+- StructTune: Structured Sparse Fine-Tuning for Efficient Adaptation of Large Language Models. [[PUB](https://doi.org/10.1162/tacl.a.803)]
+- Value Drifts: Tracing Value Alignment During LLM Post-Training. [[PUB](https://doi.org/10.1162/tacl.a.790)]
 
 ### 2025
 
@@ -2476,6 +2531,8 @@
 
 - Dynamic Prompt Compression for Efficient Inference of Large Language Models. [[PUB](https://doi.org/10.1109/TKDE.2026.3669558)]
 - Efficient Distributed Mini-Batch GNN Training With Decentralized Batch Processing. [[PUB](https://doi.org/10.1109/TKDE.2026.3721629)]
+- TimeAgent: A Training-Free LLM Agent for Time Series Foundation Models. [[PUB](https://doi.org/10.1109/TKDE.2026.3736409)]
+- What Do LLM Judges Evaluate in Recommendation Assessment? Disentangling Relevance, Local Diversity, and System-Level Diversity. [[PUB](https://doi.org/10.1109/TKDE.2026.3736381)]
 
 ### 2025
 
@@ -2664,17 +2721,22 @@
 - Exploring Efficient Reasoning Segmentation with Small Language Models. [[PUB](https://doi.org/10.1007/978-3-032-37574-2_32)]
 - Fourier Compressor: Frequency-Domain Visual Token Compression for Vision-Language Models. [[PUB](https://doi.org/10.1007/978-3-032-37035-8_16)]
 - GIDE: Unlocking Diffusion LLMs for Precise Training-Free Image Editing. [[PUB](https://doi.org/10.1007/978-3-032-37362-5_25)]
+- GTR: Guide-Then-Refine Token Compression for Training-Free Acceleration of Video-LLMs. [[PUB](https://doi.org/10.1007/978-3-032-37258-1_27)]
 - HQ-DM: Single Hadamard Transformation-Based Quantization-Aware Training for Low-Bit Diffusion Models. [[PUB](https://doi.org/10.1007/978-3-032-37627-5_8)]
 - HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding. [[PUB](https://doi.org/10.1007/978-3-032-37362-5_32)] [[CODE](https://github.com/whlscut/HSD)]
 - KATANA: Knowledge-Aligned Topology-Aware Neural Agents for RL-Driven Vision-Language Model Compression. [[PUB](https://doi.org/10.1007/978-3-032-37556-8_34)]
 - LISA: Locality-Informed Speculative Decoding for Accelerating Autoregressive Image Generation. [[PUB](https://doi.org/10.1007/978-3-032-37255-0_20)]
+- LoGeR: Long-Context Geometric Reconstruction with Hybrid Memory. [[PUB](https://doi.org/10.1007/978-3-032-37135-5_15)]
 - MixCompress: Mixture of Experts for Variable Rate Learned Image Compression. [[PUB](https://doi.org/10.1007/978-3-032-37261-1_17)]
+- MoE-ViE: Mixture of Experts Vision Encoder for Efficient Image and Video Understanding. [[PUB](https://doi.org/10.1007/978-3-032-37242-0_17)] [[CODE](https://github.com/facebookresearch/moe_vie)]
 - PackForcing: Short Video Training Suffices for Long Video Sampling and Long Context Inference. [[PUB](https://doi.org/10.1007/978-3-032-37464-6_31)]
 - ProGVC: Progressive-Based Generative Video Compression via Auto-Regressive Context Modeling. [[PUB](https://doi.org/10.1007/978-3-032-36846-1_20)]
 - Sparse-Aware Vector Quantization for Bandwidth-Efficient Collaborative 3D Semantic Occupancy Prediction. [[PUB](https://doi.org/10.1007/978-3-032-37627-5_10)]
+- Stabilizing Ultra-Low-Bit Quantization of Multimodal LLMs via Global Bit Allocation. [[PUB](https://doi.org/10.1007/978-3-032-37242-0_3)]
 - TAQ: Static-Deployable Temporal-Aware Quantization for Real-World Video Super-Resolution. [[PUB](https://doi.org/10.1007/978-3-032-37095-2_10)]
 - Towards More Efficient Decoding for Autoregressive Vision-Language-Action Models. [[PUB](https://doi.org/10.1007/978-3-032-37577-3_27)]
 - VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling. [[PUB](https://doi.org/10.1007/978-3-032-37550-6_11)] [[CODE](https://github.com/ShareLab-SII/VLZip)]
+- VQT: Vector Quantization Tuning for Efficient Fine-Tuning and Compression of Pre-Trained Vision Transformers. [[PUB](https://doi.org/10.1007/978-3-032-37242-0_26)]
 
 #### TPAMI
 
@@ -2946,6 +3008,20 @@
 - StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference (Operational Systems). [[PUB](https://www.usenix.org/conference/osdi26/presentation/wu-haonan)]
 - Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training (Operational Systems). [[PUB](https://www.usenix.org/conference/osdi26/presentation/chen-luofan)]
 - Tessera: A Holistic Pipeline Parallelism Framework for Trillion-Parameter Heterogeneous MoE Training (Operational Systems). [[PUB](https://www.usenix.org/conference/osdi26/presentation/hu-weifang)]
+
+#### SOSP
+
+- A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with CrystalLLM. [[PUB](https://doi.org/10.1145/3830418.3843852)]
+- Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC. [[PUB](https://doi.org/10.1145/3830418.3843877)]
+- Beyond Utilization: Energy-Conscious GPU Sharing for Inference Serving. [[PUB](https://doi.org/10.1145/3830418.3843913)]
+- Janus: Multi-LLM Serving at Production Scale. [[PUB](https://doi.org/10.1145/3830418.3843867)] [[CODE](https://github.com/Janus2026/Janus)]
+- Linux AGX: An Adaptive GPU eXtension to Linux Fair Scheduling for Physical AI and Robotic Systems. [[PUB](https://doi.org/10.1145/3830418.3843893)]
+- LLM-42: Enabling Determinism in LLM Inference with Verified Speculation. [[PUB](https://doi.org/10.1145/3830418.3843901)]
+- LMTracer: Fine-Grained and Real-Time Performance Profiling for Production LLM Systems. [[PUB](https://doi.org/10.1145/3830418.3843871)]
+- Sandhi: Fine-Grained Merging for Memory Efficient Multi-Model Serving. [[PUB](https://doi.org/10.1145/3830418.3843911)]
+- Scalable Context Orchestration for Serving LLMs Over Voice. [[PUB](https://doi.org/10.1145/3830418.3843860)]
+- Taming Inference Workloads at Global Scale: Foundation Model Serving in Amazon Bedrock. [[PUB](https://doi.org/10.1145/3830418.3843855)]
+- TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training. [[PUB](https://doi.org/10.1145/3830418.3843859)]
 
 #### EuroSys
 
